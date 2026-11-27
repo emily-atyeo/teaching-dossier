@@ -1,0 +1,19 @@
+project:
+  type: website
+
+website:
+  title: "Teaching Dossier"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - philo.qmd
+      - genai.qmd
+      - research-teaching.qmd
+      - teaching.qmd
+      - course-design.qmd
+      - course-redesign.qmd
+
+format:
+  html:
+    theme: cosmo
