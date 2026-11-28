@@ -54,3 +54,19 @@ footer.footer .nav-footer-right {
 footer.footer .nav-footer p {
   margin-bottom: 0;
 }
+
+p:has(+ blockquote) {
+  margin-bottom: 0.4rem;
+}
+
+blockquote,
+.blockquote,
+blockquote p {
+  color: var(--bs-body-color);
+}
+
+blockquote {
+  border-left: 3px solid #dee2e6;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}

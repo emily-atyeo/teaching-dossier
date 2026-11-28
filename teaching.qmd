@@ -23,8 +23,6 @@ The lesson abides by the principles from CTML, except for one intentional violat
 *Slides included in the Appendix, and available interactively on the [online dossier](https://emily-atyeo.github.io/teaching-dossier/teaching.html).*
 :::
 
----
-
 ## LLM Tool Calling
 
 *Co-taught in CP9101 (Methods of Instruction) · Pedagogical focus: active learning techniques for large lectures*
