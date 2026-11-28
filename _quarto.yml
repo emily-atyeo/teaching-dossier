@@ -1,6 +1,8 @@
 project:
   type: website
   output-dir: _site
+  resources:
+    - slides/*.pdf
 
 website:
   title: "Emily Atyeo | Teaching Dossier"

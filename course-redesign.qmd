@@ -1,4 +1,4 @@
 ---
-title: "Computer Science I (Course Redesign)"
+title: "Computer Science I - CPS 109 (Course Redesign)"
 ---
 
