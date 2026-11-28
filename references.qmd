@@ -2,10 +2,8 @@
 title: "References"
 ---
 
-::: {#refs}
 Fink, L. D. (2003). A self-directed guide to designing courses for significant learning. Dee Fink & Associates.
 
 Tai, J., Ajjawi, R., Boud, D., Dawson, P., & Panadero, E. (2018). Developing evaluative judgement: Enabling students to make decisions about the quality of work. Higher Education, 76(3), 467–481. https://doi.org/10.1007/s10734-017-0220-3
 
 Wood, D., Bruner, J. S., & Ross, G. (1976). The role of tutoring in problem solving. Journal of Child Psychology and Psychiatry, 17(2), 89–100. https://doi.org/10.1111/j.1469-7610.1976.tb00381.x
-:::
