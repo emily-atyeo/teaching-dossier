@@ -35,6 +35,10 @@ website:
         text: "PDF"
         href: full-dossier.qmd
         aria-label: Download full dossier (PDF)
+  page-footer:
+    border: true
+    background: "#ffffff"
+    right: "Last updated: November 2026"
 
 format:
   html:
