@@ -45,10 +45,9 @@ format:
 {{< include references.qmd >}}
 
 ```{=latex}
-% Appendix: Sample Lesson Slides. Headings are drawn on the first slide page of each
-% deck via picturecommand* (\includepdf always starts a new page, so normal headings
-% would sit alone on a blank page). addtotoc keeps the TOC entry and PDF bookmarks.
-% Place #1 at the top-left of the normal text block (picturecommand origin = page's lower-left).
+% Appendix: Sample Lesson Slides & Course Redesign. Headings are drawn on the first page
+% via picturecommand* (\includepdf always starts a new page, so normal headings would sit
+% alone on a blank page). addtotoc keeps the TOC entry and PDF bookmarks.
 \newcommand{\slideheading}[1]{\put(0,0){\parbox[b][\paperheight][t]{\paperwidth}{%
   \vspace*{\dimexpr 1in+\voffset+\topmargin+\headheight+\headsep\relax}%
   \hspace*{\dimexpr 1in+\hoffset+\oddsidemargin\relax}%
@@ -57,15 +56,20 @@ format:
 \newcommand{\slidesection}[1]{{\usekomafont{disposition}\usekomafont{section}#1\par}}
 
 \includepdf[pages=1-4, nup=2x2, frame, delta=10pt 10pt, scale=0.85, offset=0 2.5cm,
-  addtotoc={1,chapter,0,{Appendix: Sample Lesson Slides},app:slides,
+  addtotoc={1,chapter,0,{Appendix A: Sample Lesson Slides},app:slides,
             1,section,1,{Should You Truncate the Y-Axis?},app:yaxis},
-  pagecommand={}, picturecommand*={\slideheading{\slidechapter{Appendix: Sample Lesson Slides}\slidesection{Should You Truncate the Y-Axis?}}}]{slides/Should-You-Truncate-the-YAxis.pdf}
+  pagecommand={}, picturecommand*={\slideheading{\slidechapter{Appendix A: Sample Lesson Slides}\slidesection{Should You Truncate the Y-Axis?}}}]{slides/Should-You-Truncate-the-YAxis.pdf}
 \includepdf[pages=5-, nup=2x2, frame, delta=10pt 10pt, scale=0.85, pagecommand={}]{slides/Should-You-Truncate-the-YAxis.pdf}
 
 \includepdf[pages=1-4, nup=2x2, frame, delta=10pt 10pt, scale=0.85, offset=0 3.5cm,
   addtotoc={1,section,1,{LLM Tool Calling},app:llm},
   pagecommand={}, picturecommand*={\slideheading{\slidesection{LLM Tool Calling}}}]{slides/LLM-Tool-Calling.pdf}
 \includepdf[pages=5-, nup=2x2, frame, delta=10pt 10pt, scale=0.85, pagecommand={}]{slides/LLM-Tool-Calling.pdf}
+
+\includepdf[pages=1, scale=0.80, frame, offset=0 -1.2cm,
+  addtotoc={1,chapter,0,{Appendix B: CPS 109 Course Redesign},app:cps109},
+  pagecommand={}, picturecommand*={\slideheading{\slidechapter{Appendix B: CPS 109 Course Redesign}}}]{slides/CPS109-Modification.pdf}
+\includepdf[pages=2-, scale=0.85, frame, pagecommand={}]{slides/CPS109-Modification.pdf}
 ```
 
 <!-- Each included page carries its own `title:`, and the last one read wins.

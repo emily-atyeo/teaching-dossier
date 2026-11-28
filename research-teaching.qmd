@@ -2,3 +2,9 @@
 title: "Research-Informed Teaching"
 ---
 
+(Atyeo et al., 2027)
+(Carless & Boud, 2018)
+(Nicol & Macfarlane-Dick, 2006)
+(Pammer-Schindler & Prilla, 2021)
+
+![Constellation visualization of responsive communication behaviours.](images/constellation.png){.constellation-fig}

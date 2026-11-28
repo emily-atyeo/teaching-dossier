@@ -70,3 +70,47 @@ blockquote {
   padding-top: 0.25rem;
   padding-bottom: 0.25rem;
 }
+
+.constellation-fig img {
+  border-radius: 6px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.pdf-viewer {
+  border: 1px solid #dee2e6;
+  margin-bottom: 0.75rem;
+  background: #fff;
+}
+
+.pdf-viewer.portrait {
+  max-width: 700px;
+}
+
+.pdf-canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.pdf-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 0.6rem;
+  border-top: 1px solid #dee2e6;
+  font-size: 0.9rem;
+}
+
+.pdf-controls button {
+  background: #fff;
+  border: 1px solid #dee2e6;
+  padding: 0.3rem 0.75rem;
+  cursor: pointer;
+  color: inherit;
+}
+
+.pdf-controls button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
