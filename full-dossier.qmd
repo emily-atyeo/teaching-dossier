@@ -17,18 +17,6 @@ format:
 
 {{< include index.qmd >}}
 
-# Sample Lessons
-
-{{< include teaching.qmd >}}
-
-# Course Redesign: CPS 109
-
-{{< include course-redesign.qmd >}}
-
-# Course Design: Data Visualization
-
-{{< include course-design.qmd >}}
-
 # Research-Informed Teaching
 
 {{< include research-teaching.qmd >}}
@@ -36,6 +24,18 @@ format:
 # Generative AI Strategy
 
 {{< include genai.qmd >}}
+
+# Data Visualization (Course Design)
+
+{{< include course-design.qmd >}}
+
+# Computer Science I (Course Redesign)
+
+{{< include course-redesign.qmd >}}
+
+# Sample Lessons
+
+{{< include teaching.qmd >}}
 
 # References
 

@@ -9,32 +9,34 @@ website:
   page-navigation: false
   search: false
   navbar:
+    title: "Emily Atyeo"
     background: "#ffffff"
     foreground: "#1f2937"
     right:
       - text: Philosophy
         href: index.qmd
-      - text: Teaching Materials
-        menu:
-          - text: Sample Lessons
-            href: teaching.qmd
-          - text: "Course Redesign: CPS 109"
-            href: course-redesign.qmd
-          - text: "Course Design: Data Visualization"
-            href: course-design.qmd
       - text: Research
         href: research-teaching.qmd
       - text: GenAI
         href: genai.qmd
+      - text: Materials
+        menu:
+          - text: "Data Visualization (Course Design)"
+            href: course-design.qmd
+          - text: "Computer Science I (Course Redesign)"
+            href: course-redesign.qmd
+          - text: Sample Lessons
+            href: teaching.qmd
       - text: References
         href: references.qmd
-      - icon: file-earmark-pdf
+      - icon: filetype-pdf
+        text: "PDF"
         href: full-dossier.qmd
         aria-label: Download full dossier (PDF)
 
 format:
   html:
-    theme: litera
+    theme: lux
     css: styles.css
     toc: false
     number-sections: false

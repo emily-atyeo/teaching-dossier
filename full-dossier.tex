@@ -1,0 +1,365 @@
+% Options for packages loaded elsewhere
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  letterpaper,
+  DIV=11,
+  numbers=noendperiod]{scrreprt}
+\usepackage{xcolor}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+  \setmainfont[]{Helvetica Neue}
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+% Make \paragraph and \subparagraph free-standing
+\makeatletter
+\ifx\paragraph\undefined\else
+  \let\oldparagraph\paragraph
+  \renewcommand{\paragraph}{
+    \@ifstar
+      \xxxParagraphStar
+      \xxxParagraphNoStar
+  }
+  \newcommand{\xxxParagraphStar}[1]{\oldparagraph*{#1}\mbox{}}
+  \newcommand{\xxxParagraphNoStar}[1]{\oldparagraph{#1}\mbox{}}
+\fi
+\ifx\subparagraph\undefined\else
+  \let\oldsubparagraph\subparagraph
+  \renewcommand{\subparagraph}{
+    \@ifstar
+      \xxxSubParagraphStar
+      \xxxSubParagraphNoStar
+  }
+  \newcommand{\xxxSubParagraphStar}[1]{\oldsubparagraph*{#1}\mbox{}}
+  \newcommand{\xxxSubParagraphNoStar}[1]{\oldsubparagraph{#1}\mbox{}}
+\fi
+\makeatother
+
+
+\usepackage{longtable,booktabs,array}
+\newcounter{none} % for unnumbered tables
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+
+
+% definitions for citeproc citations
+\NewDocumentCommand\citeproctext{}{}
+\NewDocumentCommand\citeproc{mm}{%
+  \begingroup\def\citeproctext{#2}\cite{#1}\endgroup}
+\makeatletter
+ % allow citations to break across lines
+ \let\@cite@ofmt\@firstofone
+ % avoid brackets around text for \cite:
+ \def\@biblabel#1{}
+ \def\@cite#1#2{{#1\if@tempswa , #2\fi}}
+\makeatother
+\newlength{\cslhangindent}
+\setlength{\cslhangindent}{1.5em}
+\newlength{\csllabelwidth}
+\setlength{\csllabelwidth}{3em}
+\newenvironment{CSLReferences}[2] % #1 hanging-indent, #2 entry-spacing
+ {\begin{list}{}{%
+  \setlength{\itemindent}{0pt}
+  \setlength{\leftmargin}{0pt}
+  \setlength{\parsep}{0pt}
+  % turn on hanging indent if param 1 is 1
+  \ifodd #1
+   \setlength{\leftmargin}{\cslhangindent}
+   \setlength{\itemindent}{-1\cslhangindent}
+  \fi
+  % set entry spacing
+  \setlength{\itemsep}{#2\baselineskip}}}
+ {\end{list}}
+\usepackage{calc}
+\newcommand{\CSLBlock}[1]{\hfill\break\parbox[t]{\linewidth}{\strut\ignorespaces#1\strut}}
+\newcommand{\CSLLeftMargin}[1]{\parbox[t]{\csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLRightInline}[1]{\parbox[t]{\linewidth - \csllabelwidth}{\strut#1\strut}}
+\newcommand{\CSLIndent}[1]{\hspace{\cslhangindent}#1}
+
+
+
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+
+
+ 
+
+
+\KOMAoption{captions}{tableheading}
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\AtBeginDocument{%
+\ifdefined\contentsname
+  \renewcommand*\contentsname{Table of contents}
+\else
+  \newcommand\contentsname{Table of contents}
+\fi
+\ifdefined\listfigurename
+  \renewcommand*\listfigurename{List of Figures}
+\else
+  \newcommand\listfigurename{List of Figures}
+\fi
+\ifdefined\listtablename
+  \renewcommand*\listtablename{List of Tables}
+\else
+  \newcommand\listtablename{List of Tables}
+\fi
+\ifdefined\figurename
+  \renewcommand*\figurename{Figure}
+\else
+  \newcommand\figurename{Figure}
+\fi
+\ifdefined\tablename
+  \renewcommand*\tablename{Table}
+\else
+  \newcommand\tablename{Table}
+\fi
+}
+\@ifpackageloaded{float}{}{\usepackage{float}}
+\floatstyle{ruled}
+\@ifundefined{c@chapter}{\newfloat{codelisting}{h}{lop}}{\newfloat{codelisting}{h}{lop}[chapter]}
+\floatname{codelisting}{Listing}
+\newcommand*\listoflistings{\listof{codelisting}{List of Listings}}
+\makeatother
+\makeatletter
+\makeatother
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\@ifpackageloaded{subcaption}{}{\usepackage{subcaption}}
+\makeatother
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
+\hypersetup{
+  pdftitle={Teaching Dossier},
+  pdfauthor={Emily Atyeo},
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+
+\title{Teaching Dossier}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{Computer Science · Human-Computer Interaction · Data
+Visualization · Learning Analytics}
+\author{Emily Atyeo}
+\date{2026-11-27}
+\begin{document}
+\maketitle
+
+\renewcommand*\contentsname{Table of contents}
+{
+\setcounter{tocdepth}{0}
+\tableofcontents
+}
+
+\chapter{Teaching Philosophy}\label{teaching-philosophy}
+
+I came to computer science through the digital humanities, where I spent
+much time thinking about history, people, bias, and government
+intelligence. I study history to understand people I will never meet. I
+spent ten years in theatre, most happily as a stage manager, to
+understand the ones in front of me.
+
+This humanistic perspective makes three common assumptions about doing
+computer science difficult to accept: that a program that works is
+finished; that where the data came from does not matter; and that
+struggling means you do not have what it takes. I have heard each of
+them from fellow students and have held some myself; the third I held
+the longest. Each one settles in advance a question students could
+answer with their own evaluative judgement: their capacity to assess the
+quality of their own work and that of others (Tai et al., 2018).
+
+Teaching Philosophy My teaching answers each assumption with a habit
+from history: evaluating evidence, tracing provenance, and recognizing
+contingency.
+
+\textbf{Evidence}. To many historians, evidence is a relation, not a
+material: a source counts only against a specific claim, and only as far
+as it reaches. A program that passes its tests has shown it works on
+those inputs. When a student claims it works in general, the claim is
+about inputs not covered by the tests. So in my courses, students will
+test each other's programs: each will try to break a classmate's
+submission, and report what occurred. The class will find the limits of
+the evidence.
+
+\textbf{Provenance}. Provenance is the record of where an artifact came
+from and how the origin shaped it. Every dataset has a collection
+process, and the process is in the data: who sampled whom, where, and
+who was left out. In a database or machine learning course, before
+students touch the data, they will document its origin. I love data, and
+what I most hope to give students is the moment they realize a dataset
+is full of people.
+
+\textbf{Contingency}. Contingency is the recognition that outcomes are
+not fixed in advance: what has happened so far does not settle what
+happens next. The same is true of a student -- their ability is not
+fixed. Students who arrive without programming experience are often the
+ones who believe otherwise and, as I once did, read early struggle as
+proof they cannot succeed. So in my courses, the first submission will
+be a draft, and students will have the opportunity to resubmit after
+debugging what their classmates found.
+
+Every submission will come with a short justification of the student's
+choices, and I will mark it because I want to see how they reasoned. I
+want TMU graduates to carry these habits. People who code, build
+systems, or analyze data should be asking how far their evidence
+reaches, where their materials came from, and what they and their work
+could still become.
+
+Teaching Style My teaching thus far has happened not in a lecture hall,
+but backstage. Theatre is judgement under uncertainty that cannot be
+paused: the performance is live, mistakes happen, and the show goes on
+regardless. For the latter half of my time doing theatre, my crews and
+casts were undergraduates, and what I wanted for them is what I want for
+my students: to be comfortable forming a judgement and acting on it.
+That comfort does not simply appear -- it takes deliberate structure and
+support.
+
+The clearest example is my crew on my latest production, Pippin. From
+the first rehearsal, I created three shared documents: a script to be
+annotated by all crew, a cue sheet we built collectively, and a slide
+deck of labelled scene diagrams. The crew decided amongst themselves who
+would take which job and typed their names onto the diagrams.
+
+By tech week, I taped these diagrams all over the wall backstage in
+running order, so anyone could glance up and see where they were and
+what came next. I stayed on headset, but with every show, the crew
+looked at the diagrams less and less. By closing night, the diagrams
+were essentially decoration. Being needed less is an unusual thing to be
+proud of, but I am. Wood et al.~(1976) called this scaffolding, and
+described it fading as the learner became more capable.
+
+In large computer science courses, I cannot be on a headset with
+everyone, so fixed forms will do the wall's job. A student's
+break-report will have three parts (input, expected, observed) and their
+justifications will be short, so that every student's reasoning is still
+read by a person, not just their code by an autograder. Students will
+practice on drafts, which earn credit for being submitted; only the
+final version will be graded. Like the wall, these forms are meant to be
+outgrown.
+
+I want students to treat code as evidence about the code, never about
+themselves or each other. Break-reports will describe what the program
+did, not what its author did wrong, and the first code the class breaks
+will be mine. Midway through each term, I will ask students anonymously
+what is and isn't working, and I will tell them what I changed.
+
+Looking Ahead I am prepared to teach CPS 109 (Computer Science I), CPS
+613 (Human-Computer Interaction), CPS 803 (Machine Learning), and CPS
+844 (Data Mining). I would like to develop a course on human-AI
+interaction, because it is where my research sits: students now
+regularly assess work produced by AI tools, and all three historical
+habits apply. What I want to keep learning is how to understand the
+students in front of me when there are hundreds of them: who is
+struggling, and how to reach them.
+
+Both of my backgrounds taught me the importance of judgement under
+uncertainty, and computer science is no different: I cannot predict the
+future of this field. I want my students to have agency in it anyway.
+Strengthening their evaluative judgement is a path to that agency.
+
+\chapter{Research-Informed Teaching}\label{research-informed-teaching}
+
+\chapter{Generative AI Strategy}\label{generative-ai-strategy}
+
+\chapter{Data Visualization (Course
+Design)}\label{data-visualization-course-design}
+
+\section{Resources}\label{resources}
+
+\chapter{Computer Science I (Course
+Redesign)}\label{computer-science-i-course-redesign}
+
+\chapter{Sample Lessons}\label{sample-lessons}
+
+\chapter{References}\label{references}
+
+\protect\phantomsection\label{refs}
+\begin{CSLReferences}{0}{1}
+Fink, L. D. (2003). A self-directed guide to designing courses for
+significant learning. Dee Fink \& Associates.
+
+Tai, J., Ajjawi, R., Boud, D., Dawson, P., \& Panadero, E. (2018).
+Developing evaluative judgement: Enabling students to make decisions
+about the quality of work. Higher Education, 76(3), 467--481.
+https://doi.org/10.1007/s10734-017-0220-3
+
+Wood, D., Bruner, J. S., \& Ross, G. (1976). The role of tutoring in
+problem solving. Journal of Child Psychology and Psychiatry, 17(2),
+89--100. https://doi.org/10.1111/j.1469-7610.1976.tb00381.x
+
+\end{CSLReferences}
+
+
+
+
+\end{document}

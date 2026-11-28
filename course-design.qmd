@@ -1,5 +1,5 @@
 ---
-title: "Course Design: Data Visualization"
+title: "Data Visualization (Course Design)"
 ---
 
 ## Resources
