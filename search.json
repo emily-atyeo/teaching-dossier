@@ -4,35 +4,51 @@
     "href": "philo.html",
     "title": "Teaching Philosophy",
     "section": "",
-    "text": "Teaching Philosophy"
+    "text": "Teaching Philosophy",
+    "crumbs": [
+      "Teaching Philosophy"
+    ]
   },
   {
     "objectID": "course-design.html",
     "href": "course-design.html",
     "title": "Data Visualization Course Page",
     "section": "",
-    "text": "Data Visualization Course Page\n\n\nResources"
+    "text": "Data Visualization Course Page\n\n\nResources",
+    "crumbs": [
+      "Sample Teaching Materials",
+      "Course & Assessment Design"
+    ]
   },
   {
     "objectID": "genai.html",
     "href": "genai.html",
     "title": "Generative-AI Strategy",
     "section": "",
-    "text": "Generative-AI Strategy"
+    "text": "Generative-AI Strategy",
+    "crumbs": [
+      "GenAI Strategy"
+    ]
   },
   {
     "objectID": "research-teaching.html",
     "href": "research-teaching.html",
     "title": "Research-Informed Teaching",
     "section": "",
-    "text": "Research-Informed Teaching"
+    "text": "Research-Informed Teaching",
+    "crumbs": [
+      "Research-Informed Teaching"
+    ]
   },
   {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Teaching Dossier",
     "section": "",
-    "text": "Teaching Dossier"
+    "text": "Teaching Dossier",
+    "crumbs": [
+      "Home"
+    ]
   },
   {
     "objectID": "sandbox.html",
