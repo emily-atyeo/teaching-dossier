@@ -10,24 +10,20 @@
     ]
   },
   {
-    "objectID": "course-design.html",
-    "href": "course-design.html",
-    "title": "Data Visualization Course Page",
+    "objectID": "sandbox.html",
+    "href": "sandbox.html",
+    "title": "Test",
     "section": "",
-    "text": "Data Visualization Course Page\n\n\nResources",
-    "crumbs": [
-      "Sample Teaching Materials",
-      "Course & Assessment Design"
-    ]
+    "text": "Test"
   },
   {
-    "objectID": "genai.html",
-    "href": "genai.html",
-    "title": "Generative-AI Strategy",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Teaching Dossier",
     "section": "",
-    "text": "Generative-AI Strategy",
+    "text": "Teaching Dossier",
     "crumbs": [
-      "GenAI Strategy"
+      "Home"
     ]
   },
   {
@@ -41,20 +37,24 @@
     ]
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Teaching Dossier",
+    "objectID": "genai.html",
+    "href": "genai.html",
+    "title": "Generative-AI Strategy",
     "section": "",
-    "text": "Teaching Dossier",
+    "text": "Generative-AI Strategy",
     "crumbs": [
-      "Home"
+      "GenAI Strategy"
     ]
   },
   {
-    "objectID": "sandbox.html",
-    "href": "sandbox.html",
-    "title": "Test",
+    "objectID": "course-design.html",
+    "href": "course-design.html",
+    "title": "Data Visualization Course Page",
     "section": "",
-    "text": "Test"
+    "text": "Data Visualization Course Page\n\n\nResources",
+    "crumbs": [
+      "Sample Teaching Materials",
+      "Course & Assessment Design"
+    ]
   }
 ]
