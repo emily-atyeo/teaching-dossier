@@ -153,6 +153,55 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<p>Worked with a colleague to redesign elements of TMU’s CPS109 (Computer Science I) course.</p>
+<div class="pdf-viewer portrait" data-pdf="slides/CPS109-Modification.pdf">
+  <canvas class="pdf-canvas"></canvas>
+  <div class="pdf-controls">
+    <button class="pdf-prev" disabled="">← Prev</button>
+    <span class="pdf-page-info">1 / 2</span>
+    <button class="pdf-next">Next →</button>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>
+  pdfjsLib.GlobalWorkerOptions.workerSrc =
+    "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+
+  document.querySelectorAll(".pdf-viewer").forEach(async (viewer) => {
+    const url = viewer.dataset.pdf;
+    const canvas = viewer.querySelector(".pdf-canvas");
+    const ctx = canvas.getContext("2d");
+    const prevBtn = viewer.querySelector(".pdf-prev");
+    const nextBtn = viewer.querySelector(".pdf-next");
+    const pageInfo = viewer.querySelector(".pdf-page-info");
+
+    const pdf = await pdfjsLib.getDocument(url).promise;
+    let pageNum = 1;
+
+    async function renderPage(num) {
+      const page = await pdf.getPage(num);
+      const scale = 2;
+      const viewport = page.getViewport({ scale });
+      canvas.width = viewport.width;
+      canvas.height = viewport.height;
+      await page.render({ canvasContext: ctx, viewport }).promise;
+      pageInfo.textContent = `${num} / ${pdf.numPages}`;
+      prevBtn.disabled = num <= 1;
+      nextBtn.disabled = num >= pdf.numPages;
+    }
+
+    prevBtn.addEventListener("click", () => {
+      if (pageNum > 1) renderPage(--pageNum);
+    });
+    nextBtn.addEventListener("click", () => {
+      if (pageNum < pdf.numPages) renderPage(++pageNum);
+    });
+
+    renderPage(pageNum);
+  });
+</script>
+<p><a href="slides/CPS109-Modification.pdf">Download redesign proposal (PDF)</a></p>
 
 
 

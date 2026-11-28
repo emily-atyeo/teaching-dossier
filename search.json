@@ -7,6 +7,13 @@
     "text": "Atyeo, E., Rezaiefar, R., Ramaswamy, M., & Raman, P. (2027, April 14–18). Designing visual feedback for evaluative judgement: Interpretive compromises in professions education [Poster presentation accepted]. American Educational Research Association Annual Meeting, Toronto, ON, Canada.\nCarless, D., & Boud, D. (2018). The development of student feedback literacy: Enabling uptake of feedback. Assessment & Evaluation in Higher Education, 43(8), 1315–1325. https://doi.org/10.1080/02602938.2018.1463354\nFink, L. D. (2003). A self-directed guide to designing courses for significant learning. Dee Fink & Associates.\nNicol, D. J., & Macfarlane-Dick, D. (2006). Formative assessment and self-regulated learning: A model and seven principles of good feedback practice. Studies in Higher Education, 31(2), 199–218. https://doi.org/10.1080/03075070600572090\nPammer-Schindler, V., & Prilla, M. (2021). The reflection object: An activity-theory informed concept for designing for reflection. Interacting with Computers, 33(3), 295–310. https://doi.org/10.1093/iwc/iwab027\nTai, J., Ajjawi, R., Boud, D., Dawson, P., & Panadero, E. (2018). Developing evaluative judgement: Enabling students to make decisions about the quality of work. Higher Education, 76(3), 467–481. https://doi.org/10.1007/s10734-017-0220-3\nWood, D., Bruner, J. S., & Ross, G. (1976). The role of tutoring in problem solving. Journal of Child Psychology and Psychiatry, 17(2), 89–100. https://doi.org/10.1111/j.1469-7610.1976.tb00381.x"
   },
   {
+    "objectID": "research-teaching.html",
+    "href": "research-teaching.html",
+    "title": "Research-Informed Teaching",
+    "section": "",
+    "text": "(Atyeo et al., 2027) (Carless & Boud, 2018) (Nicol & Macfarlane-Dick, 2006) (Pammer-Schindler & Prilla, 2021)\n\n\n\nConstellation visualization of responsive communication behaviours."
+  },
+  {
     "objectID": "teaching.html",
     "href": "teaching.html",
     "title": "Sample Lessons",
@@ -28,11 +35,74 @@
     "text": "LLM Tool Calling\nCo-taught in CP9101 (Methods of Instruction) · Pedagogical focus: active learning techniques for large lectures\nThe lesson uses a local news story about an AI agent incident as a narrative example, alongside think-pair-share with finger voting, a tool calling simulator, and an exit question to check for learning. The story was meant to demonstrate why students should care about tool calling and to connect it to a life they know.\nLearning Goals. Students will be able to:\n\npredict whether a prompt will trigger a tool call, given the tools available to the model\ntrace a tool call step by step, from user prompt to final answer\n\n\n  \n  \n    ← Prev\n    – / –\n    Next →\n  \n\nDownload slides (PDF)\nAnonymous Peer Feedback\n\n“Engaging anecdote right at the beginning with Rob Muse malfunction. Minimal text on slides was good for minimizing cognitive overload. The content was presented in coherent narrative, each idea flowed into the next. The core concepts were emphasized numerous times with examples and questions.”"
   },
   {
+    "objectID": "course-redesign.html",
+    "href": "course-redesign.html",
+    "title": "Computer Science I - CPS 109 (Course Redesign)",
+    "section": "",
+    "text": "Worked with a colleague to redesign elements of TMU’s CPS109 (Computer Science I) course.\n\n  \n  \n    ← Prev\n    1 / 2\n    Next →\n  \n\n\n\n\nDownload redesign proposal (PDF)"
+  },
+  {
+    "objectID": "genai.html#should-genai-be-built-into-a-course-required-or-left-optional",
+    "href": "genai.html#should-genai-be-built-into-a-course-required-or-left-optional",
+    "title": "Generative AI Strategy",
+    "section": "Should GenAI be built into a course, required, or left optional?",
+    "text": "Should GenAI be built into a course, required, or left optional?"
+  },
+  {
+    "objectID": "genai.html#should-instructors-even-acknowledge-the-existence-of-genai",
+    "href": "genai.html#should-instructors-even-acknowledge-the-existence-of-genai",
+    "title": "Generative AI Strategy",
+    "section": "Should instructors even acknowledge the existence of GenAI?",
+    "text": "Should instructors even acknowledge the existence of GenAI?"
+  },
+  {
+    "objectID": "genai.html#how-do-i-want-my-students-to-interact-with-genai",
+    "href": "genai.html#how-do-i-want-my-students-to-interact-with-genai",
+    "title": "Generative AI Strategy",
+    "section": "How do I want my students to interact with GenAI?",
+    "text": "How do I want my students to interact with GenAI?"
+  },
+  {
+    "objectID": "genai.html#what-does-an-assignment-measure-when-students-can-use-genai",
+    "href": "genai.html#what-does-an-assignment-measure-when-students-can-use-genai",
+    "title": "Generative AI Strategy",
+    "section": "What does an assignment measure when students can use GenAI?",
+    "text": "What does an assignment measure when students can use GenAI?"
+  },
+  {
+    "objectID": "genai.html#is-there-a-case-for-encouraging-the-use-of-genai",
+    "href": "genai.html#is-there-a-case-for-encouraging-the-use-of-genai",
+    "title": "Generative AI Strategy",
+    "section": "Is there a case for encouraging the use of GenAI?",
+    "text": "Is there a case for encouraging the use of GenAI?"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Teaching Philosophy",
     "section": "",
-    "text": "I came to computer science through the digital humanities, where I spent much time thinking about history, people, bias, and government intelligence. I study history to understand people I will never meet. I spent ten years in theatre, most happily as a stage manager, to understand the ones in front of me.\nThis humanistic perspective makes three common assumptions about doing computer science difficult to accept: that a program that works is finished; that where the data came from does not matter; and that struggling means you do not have what it takes. I have heard each of them from fellow students and have held some myself; the third I held the longest. Each one settles in advance a question students could answer with their own evaluative judgement: their capacity to assess the quality of their own work and that of others (Tai et al., 2018).\nTeaching Philosophy My teaching answers each assumption with a habit from history: evaluating evidence, tracing provenance, and recognizing contingency.\nEvidence. To many historians, evidence is a relation, not a material: a source counts only against a specific claim, and only as far as it reaches. A program that passes its tests has shown it works on those inputs. When a student claims it works in general, the claim is about inputs not covered by the tests. So in my courses, students will test each other’s programs: each will try to break a classmate’s submission, and report what occurred. The class will find the limits of the evidence.\nProvenance. Provenance is the record of where an artifact came from and how the origin shaped it. Every dataset has a collection process, and the process is in the data: who sampled whom, where, and who was left out. In a database or machine learning course, before students touch the data, they will document its origin. I love data, and what I most hope to give students is the moment they realize a dataset is full of people.\nContingency. Contingency is the recognition that outcomes are not fixed in advance: what has happened so far does not settle what happens next. The same is true of a student – their ability is not fixed. Students who arrive without programming experience are often the ones who believe otherwise and, as I once did, read early struggle as proof they cannot succeed. So in my courses, the first submission will be a draft, and students will have the opportunity to resubmit after debugging what their classmates found.\nEvery submission will come with a short justification of the student’s choices, and I will mark it because I want to see how they reasoned. I want TMU graduates to carry these habits. People who code, build systems, or analyze data should be asking how far their evidence reaches, where their materials came from, and what they and their work could still become.\nTeaching Style My teaching thus far has happened not in a lecture hall, but backstage. Theatre is judgement under uncertainty that cannot be paused: the performance is live, mistakes happen, and the show goes on regardless. For the latter half of my time doing theatre, my crews and casts were undergraduates, and what I wanted for them is what I want for my students: to be comfortable forming a judgement and acting on it. That comfort does not simply appear – it takes deliberate structure and support.\nThe clearest example is my crew on my latest production, Pippin. From the first rehearsal, I created three shared documents: a script to be annotated by all crew, a cue sheet we built collectively, and a slide deck of labelled scene diagrams. The crew decided amongst themselves who would take which job and typed their names onto the diagrams.\nBy tech week, I taped these diagrams all over the wall backstage in running order, so anyone could glance up and see where they were and what came next. I stayed on headset, but with every show, the crew looked at the diagrams less and less. By closing night, the diagrams were essentially decoration. Being needed less is an unusual thing to be proud of, but I am. Wood et al. (1976) called this scaffolding, and described it fading as the learner became more capable.\nIn large computer science courses, I cannot be on a headset with everyone, so fixed forms will do the wall’s job. A student’s break-report will have three parts (input, expected, observed) and their justifications will be short, so that every student’s reasoning is still read by a person, not just their code by an autograder. Students will practice on drafts, which earn credit for being submitted; only the final version will be graded. Like the wall, these forms are meant to be outgrown.\nI want students to treat code as evidence about the code, never about themselves or each other. Break-reports will describe what the program did, not what its author did wrong, and the first code the class breaks will be mine. Midway through each term, I will ask students anonymously what is and isn’t working, and I will tell them what I changed.\nLooking Ahead I am prepared to teach CPS 109 (Computer Science I), CPS 613 (Human-Computer Interaction), CPS 803 (Machine Learning), and CPS 844 (Data Mining). I would like to develop a course on human-AI interaction, because it is where my research sits: students now regularly assess work produced by AI tools, and all three historical habits apply. What I want to keep learning is how to understand the students in front of me when there are hundreds of them: who is struggling, and how to reach them.\nBoth of my backgrounds taught me the importance of judgement under uncertainty, and computer science is no different: I cannot predict the future of this field. I want my students to have agency in it anyway. Strengthening their evaluative judgement is a path to that agency."
+    "text": "I came to computer science through the digital humanities, where I spent much time thinking about history, people, bias, and government intelligence. I study history to understand people I will never meet. I spent ten years in theatre, most happily as a stage manager, to understand the ones in front of me.\nThis humanistic perspective makes three common assumptions about doing computer science difficult to accept: that a program that works is finished; that where the data came from does not matter; and that struggling means you do not have what it takes. I have heard each of them from fellow students and have held some myself; the third I held the longest. Each one settles in advance a question students could answer with their own evaluative judgement: their capacity to assess the quality of their own work and that of others (Tai et al., 2018)."
+  },
+  {
+    "objectID": "index.html#teaching-philosophy",
+    "href": "index.html#teaching-philosophy",
+    "title": "Teaching Philosophy",
+    "section": "Teaching Philosophy",
+    "text": "Teaching Philosophy\nMy teaching answers each assumption with a habit from history: evaluating evidence, tracing provenance, and recognizing contingency.\nEvidence. To many historians, evidence is a relation, not a material: a source counts only against a specific claim, and only as far as it reaches. A program that passes its tests has shown it works on those inputs. When a student claims it works in general, the claim is about inputs not covered by the tests. So in my courses, students will test each other’s programs: each will try to break a classmate’s submission, and report what occurred. The class will find the limits of the evidence.\nProvenance. Provenance is the record of where an artifact came from and how the origin shaped it. Every dataset has a collection process, and the process is in the data: who sampled whom, where, and who was left out. In a database or machine learning course, before students touch the data, they will document its origin. I love data, and what I most hope to give students is the moment they realize a dataset is full of people.\nContingency. Contingency is the recognition that outcomes are not fixed in advance: what has happened so far does not settle what happens next. The same is true of a student – their ability is not fixed. Students who arrive without programming experience are often the ones who believe otherwise and, as I once did, read early struggle as proof they cannot succeed. So in my courses, the first submission will be a draft, and students will have the opportunity to resubmit after debugging what their classmates found.\nEvery submission will come with a short justification of the student’s choices, and I will mark it because I want to see how they reasoned. I want TMU graduates to carry these habits. People who code, build systems, or analyze data should be asking how far their evidence reaches, where their materials came from, and what they and their work could still become."
+  },
+  {
+    "objectID": "index.html#teaching-style",
+    "href": "index.html#teaching-style",
+    "title": "Teaching Philosophy",
+    "section": "Teaching Style",
+    "text": "Teaching Style\nMy teaching thus far has happened not in a lecture hall, but backstage. Theatre is judgement under uncertainty that cannot be paused: the performance is live, mistakes happen, and the show goes on regardless. For the latter half of my time doing theatre, my crews and casts were undergraduates, and what I wanted for them is what I want for my students: to be comfortable forming a judgement and acting on it. That comfort does not simply appear – it takes deliberate structure and support.\nThe clearest example is my crew on my latest production, Pippin. From the first rehearsal, I created three shared documents: a script to be annotated by all crew, a cue sheet we built collectively, and a slide deck of labelled scene diagrams. The crew decided amongst themselves who would take which job and typed their names onto the diagrams.\nBy tech week, I taped these diagrams all over the wall backstage in running order, so anyone could glance up and see where they were and what came next. I stayed on headset, but with every show, the crew looked at the diagrams less and less. By closing night, the diagrams were essentially decoration. Being needed less is an unusual thing to be proud of, but I am. Wood et al. (1976) called this scaffolding, and described it fading as the learner became more capable.\nIn large computer science courses, I cannot be on a headset with everyone, so fixed forms will do the wall’s job. A student’s break-report will have three parts (input, expected, observed) and their justifications will be short, so that every student’s reasoning is still read by a person, not just their code by an autograder. Students will practice on drafts, which earn credit for being submitted; only the final version will be graded. Like the wall, these forms are meant to be outgrown.\nI want students to treat code as evidence about the code, never about themselves or each other. Break-reports will describe what the program did, not what its author did wrong, and the first code the class breaks will be mine. Midway through each term, I will ask students anonymously what is and isn’t working, and I will tell them what I changed."
+  },
+  {
+    "objectID": "index.html#looking-ahead",
+    "href": "index.html#looking-ahead",
+    "title": "Teaching Philosophy",
+    "section": "Looking Ahead",
+    "text": "Looking Ahead\nI am prepared to teach CPS 109 (Computer Science I), CPS 613 (Human-Computer Interaction), CPS 803 (Machine Learning), and CPS 844 (Data Mining). I would like to develop a course on human-AI interaction, because it is where my research sits: students now regularly assess work produced by AI tools, and all three historical habits apply. What I want to keep learning is how to understand the students in front of me when there are hundreds of them: who is struggling, and how to reach them.\nBoth of my backgrounds taught me the importance of judgement under uncertainty, and computer science is no different: I cannot predict the future of this field. I want my students to have agency in it anyway. Strengthening their evaluative judgement is a path to that agency."
   },
   {
     "objectID": "sandbox.html",
