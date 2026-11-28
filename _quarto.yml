@@ -2,7 +2,9 @@ project:
   type: website
 
 website:
-  title: "Teaching Dossier"
+  title: "Emily Atyeo | Teaching Dossier"
+  site-url: https://emily-atyeo.github.io/teaching-dossier/
+  description: "Teaching dossier of Emily Atyeo: computer science, human-computer interaction, data visualization, learning analytics, and AI in education."
   navbar:
     left:
       - href: index.qmd
@@ -16,4 +18,4 @@ website:
 
 format:
   html:
-    theme: cosmo
+    theme: lux
