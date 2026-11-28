@@ -7,6 +7,27 @@
     "text": "Fink, L. D. (2003). A self-directed guide to designing courses for significant learning. Dee Fink & Associates.\nTai, J., Ajjawi, R., Boud, D., Dawson, P., & Panadero, E. (2018). Developing evaluative judgement: Enabling students to make decisions about the quality of work. Higher Education, 76(3), 467–481. https://doi.org/10.1007/s10734-017-0220-3\nWood, D., Bruner, J. S., & Ross, G. (1976). The role of tutoring in problem solving. Journal of Child Psychology and Psychiatry, 17(2), 89–100. https://doi.org/10.1111/j.1469-7610.1976.tb00381.x"
   },
   {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Sample Lessons",
+    "section": "",
+    "text": "Taught in CP9101 (Methods of Instruction) · Pedagogical focus: Cognitive Theory of Multimedia Learning (CTML)\nThe lesson abides by the principles from CTML, except for one intentional violation in which a visualization is described verbally with no accompanying image. This was meant to demonstrate the importance of images for student learning and understanding of data visualization.\nLearning Goals. Students will be able to:\n\nidentify a truncated y-axis and how it changes the perceived size of a difference\njudge whether truncating the y-axis is justified for a given chart\nidentify where a lesson violates CTML\n\n\n\n  \n  \n    ← Prev\n    – / –\n    Next →\n  \n\nDownload slides (PDF)"
+  },
+  {
+    "objectID": "teaching.html#should-you-truncate-the-y-axis",
+    "href": "teaching.html#should-you-truncate-the-y-axis",
+    "title": "Sample Lessons",
+    "section": "",
+    "text": "Taught in CP9101 (Methods of Instruction) · Pedagogical focus: Cognitive Theory of Multimedia Learning (CTML)\nThe lesson abides by the principles from CTML, except for one intentional violation in which a visualization is described verbally with no accompanying image. This was meant to demonstrate the importance of images for student learning and understanding of data visualization.\nLearning Goals. Students will be able to:\n\nidentify a truncated y-axis and how it changes the perceived size of a difference\njudge whether truncating the y-axis is justified for a given chart\nidentify where a lesson violates CTML\n\n\n\n  \n  \n    ← Prev\n    – / –\n    Next →\n  \n\nDownload slides (PDF)"
+  },
+  {
+    "objectID": "teaching.html#llm-tool-calling",
+    "href": "teaching.html#llm-tool-calling",
+    "title": "Sample Lessons",
+    "section": "LLM Tool Calling",
+    "text": "LLM Tool Calling\nCo-taught in CP9101 (Methods of Instruction) · Pedagogical focus: active learning techniques for large lectures\nThe lesson uses a local news story about an AI agent incident as a narrative example, alongside think-pair-share with finger voting, a tool calling simulator, and an exit question to check for learning. The story was meant to demonstrate why students should care about tool calling and to connect it to a life they know.\nLearning Goals. Students will be able to:\n\npredict whether a prompt will trigger a tool call, given the tools available to the model\ntrace a tool call step by step, from user prompt to final answer\n\n\n  \n  \n    ← Prev\n    – / –\n    Next →\n  \n\nDownload slides (PDF)\nAnonymous Peer Feedback\n\n“Engaging anecdote right at the beginning with Rob Muse malfunction. Minimal text on slides was good for minimizing cognitive overload. The content was presented in coherent narrative, each idea flowed into the next. The core concepts were emphasized numerous times with examples and questions.”"
+  },
+  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Teaching Philosophy",

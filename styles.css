@@ -13,3 +13,31 @@
   color: #6c757d;
   font-weight: 400;
 }
+/* Lesson/section headings: sentence case, a step below the all-caps h1 page title */
+main h2 {
+  text-transform: none;
+  letter-spacing: 0.01em;
+  font-size: 1.45rem;
+  margin-top: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Keep intro lines (e.g. "Learning Goals") close to the list they introduce */
+p:has(+ ul) {
+  margin-bottom: 0.35rem;
+}
+
+/* Give the slide viewer breathing room below preceding lists */
+main .pdf-slides {
+  margin-top: 1.5rem;
+}
+
+/* Make bold labels stand out */
+strong {
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+#title-block-header {
+  margin-bottom: 2rem;
+}
