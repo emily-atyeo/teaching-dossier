@@ -1,5 +1,5 @@
-# Data Visualization Course Page
+---
+title: "Course Design: Data Visualization"
+---
 
-
-
-# Resources
+## Resources

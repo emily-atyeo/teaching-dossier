@@ -1,1 +1,4 @@
-# Research-Informed Teaching
+---
+title: "Research-Informed Teaching"
+---
+

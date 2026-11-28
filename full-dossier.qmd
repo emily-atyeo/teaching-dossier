@@ -1,0 +1,49 @@
+---
+title: "Teaching Dossier"
+author: "Emily Atyeo"
+subtitle: "Computer Science · Human-Computer Interaction · Data Visualization · Learning Analytics"
+date: today
+format:
+  pdf:
+    documentclass: scrreprt
+    toc: true
+    toc-depth: 1
+    number-sections: false
+    colorlinks: true
+    mainfont: "Helvetica Neue"
+---
+
+# Teaching Philosophy
+
+{{< include index.qmd >}}
+
+# Sample Lessons
+
+{{< include teaching.qmd >}}
+
+# Course Redesign: CPS 109
+
+{{< include course-redesign.qmd >}}
+
+# Course Design: Data Visualization
+
+{{< include course-design.qmd >}}
+
+# Research-Informed Teaching
+
+{{< include research-teaching.qmd >}}
+
+# Generative AI Strategy
+
+{{< include genai.qmd >}}
+
+# References
+
+{{< include references.qmd >}}
+
+<!-- Each included page carries its own `title:`, and the last one read wins.
+     Re-assert the dossier's title here, after all includes, so the PDF cover is correct. -->
+
+---
+title: "Teaching Dossier"
+---

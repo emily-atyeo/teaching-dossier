@@ -1,1 +1,69 @@
-# Test
+---
+title: "Sandbox: Y-Axis Truncation Demo"
+format:
+  html:
+    code-fold: true
+---
+
+A quick client-side test of Observable JS in Quarto. No Python is needed: everything below runs in the browser.
+
+Drag the slider to move the bottom of the y-axis up from zero. Watch how a small difference between groups starts to look dramatic. This is a classic example of a misleading chart.
+
+```{ojs}
+//| echo: false
+viewof yMin = Inputs.range([0, 90], {
+  label: "Y-axis starts at",
+  step: 1,
+  value: 0
+})
+```
+
+```{ojs}
+//| echo: false
+data = [
+  { section: "Section A", score: 92 },
+  { section: "Section B", score: 94 },
+  { section: "Section C", score: 95 },
+  { section: "Section D", score: 97 }
+]
+
+Plot.plot({
+  height: 360,
+  marginLeft: 50,
+  y: {
+    domain: [yMin, 100],
+    grid: true,
+    label: "Average quiz score (%)"
+  },
+  x: { label: null },
+  marks: [
+    Plot.barY(data, {
+      x: "section",
+      // Draw bars from the visible axis floor so they never spill below it
+      y1: yMin,
+      y2: "score",
+      fill: "#0f766e",
+      tip: true
+    }),
+    Plot.text(data, {
+      x: "section",
+      y: "score",
+      text: d => `${d.score}%`,
+      dy: -8
+    }),
+    Plot.ruleY([yMin], { stroke: yMin > 0 ? "#b5523b" : "currentColor", strokeWidth: 1.5 })
+  ]
+})
+```
+
+```{ojs}
+//| echo: false
+{
+  const lo = Math.min(...data.map(d => d.score));
+  const hi = Math.max(...data.map(d => d.score));
+  const ratio = (hi - yMin) / (lo - yMin);
+  return md`**Real gap:** ${hi - lo} points (${((hi / lo - 1) * 100).toFixed(1)}% higher).
+**Visual gap:** the tallest bar is **${ratio.toFixed(1)}×** the height of the shortest.
+${yMin > 0 ? "⚠️ The axis is truncated, so the visual gap overstates the real difference." : "✅ The axis starts at zero, so bar heights are honest."}`;
+}
+```

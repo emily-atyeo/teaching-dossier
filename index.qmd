@@ -1,1 +1,27 @@
-# Teaching Dossier
+---
+title: "Teaching Philosophy"
+title-block-style: none
+---
+
+::: {.content-visible when-format="html"}
+
+::: {.hero}
+[Teaching Dossier]{.hero-eyebrow}
+
+# Emily Atyeo {.hero-name .unnumbered .unlisted}
+
+[Computer Science · Human-Computer Interaction · Data Visualization · Learning Analytics]{.hero-subtitle}
+
+::: {.hero-links}
+[Sample Lessons](teaching.qmd){.pill}
+[Data Visualization Course](course-design.qmd){.pill}
+[Research-Informed Teaching](research-teaching.qmd){.pill}
+[GenAI Strategy](genai.qmd){.pill}
+:::
+:::
+
+## Teaching Philosophy
+
+:::
+
+<!-- Teaching philosophy content goes here. Everything below this line appears on the website and in the full-dossier PDF. -->

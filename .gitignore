@@ -1,4 +1,12 @@
+# Quarto build output & cache
+/_book/
+/_site/
 /.quarto/
-_site/
-.venv/
 **/*.quarto_ipynb
+
+# Python virtual environment
+/.venv/
+
+# OS cruft
+.DS_Store
+

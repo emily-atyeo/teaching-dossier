@@ -1,34 +1,40 @@
 project:
   type: website
+  output-dir: _site
 
 website:
   title: "Emily Atyeo | Teaching Dossier"
   site-url: https://emily-atyeo.github.io/teaching-dossier/
   description: "Teaching dossier of Emily Atyeo: computer science, human-computer interaction, data visualization, learning analytics, and AI in education."
-  page-navigation: true
-  sidebar:
-    style: docked
-    search: true
-    contents:
-      - href: index.qmd
-        text: Home
-      - href: philo.qmd
-        text: Teaching Philosophy
-      - section: "Sample Teaching Materials"
-        contents:
-          - href: teaching.qmd
-            text: Teaching
-          - href: course-redesign.qmd
-            text: Course Re-Design
-          - href: course-design.qmd
-            text: "Course & Assessment Design"
-      - href: genai.qmd
-        text: GenAI Strategy
-      - href: research-teaching.qmd
-        text: Research-Informed Teaching
-      - href: references.qmd
-        text: References
+  page-navigation: false
+  search: false
+  navbar:
+    background: "#ffffff"
+    foreground: "#1f2937"
+    right:
+      - text: Philosophy
+        href: index.qmd
+      - text: Teaching Materials
+        menu:
+          - text: Sample Lessons
+            href: teaching.qmd
+          - text: "Course Redesign: CPS 109"
+            href: course-redesign.qmd
+          - text: "Course Design: Data Visualization"
+            href: course-design.qmd
+      - text: Research
+        href: research-teaching.qmd
+      - text: GenAI
+        href: genai.qmd
+      - text: References
+        href: references.qmd
+      - icon: file-earmark-pdf
+        href: full-dossier.qmd
+        aria-label: Download full dossier (PDF)
 
 format:
   html:
-    theme: lux
+    theme: litera
+    css: styles.css
+    toc: false
+    number-sections: false
