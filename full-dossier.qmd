@@ -11,6 +11,9 @@ format:
     number-sections: false
     colorlinks: true
     mainfont: "Helvetica Neue"
+    include-in-header:
+      text: |
+        \usepackage{pdfpages}
 ---
 
 # Teaching Philosophy
@@ -40,6 +43,30 @@ format:
 # References
 
 {{< include references.qmd >}}
+
+```{=latex}
+% Appendix: Sample Lesson Slides. Headings are drawn on the first slide page of each
+% deck via picturecommand* (\includepdf always starts a new page, so normal headings
+% would sit alone on a blank page). addtotoc keeps the TOC entry and PDF bookmarks.
+% Place #1 at the top-left of the normal text block (picturecommand origin = page's lower-left).
+\newcommand{\slideheading}[1]{\put(0,0){\parbox[b][\paperheight][t]{\paperwidth}{%
+  \vspace*{\dimexpr 1in+\voffset+\topmargin+\headheight+\headsep\relax}%
+  \hspace*{\dimexpr 1in+\hoffset+\oddsidemargin\relax}%
+  \parbox[t]{\textwidth}{\raggedright #1}}}}
+\newcommand{\slidechapter}[1]{{\usekomafont{disposition}\usekomafont{chapter}#1\par}\vspace{1.2em}}
+\newcommand{\slidesection}[1]{{\usekomafont{disposition}\usekomafont{section}#1\par}}
+
+\includepdf[pages=1-4, nup=2x2, frame, delta=10pt 10pt, scale=0.85, offset=0 2.5cm,
+  addtotoc={1,chapter,0,{Appendix: Sample Lesson Slides},app:slides,
+            1,section,1,{Should You Truncate the Y-Axis?},app:yaxis},
+  pagecommand={}, picturecommand*={\slideheading{\slidechapter{Appendix: Sample Lesson Slides}\slidesection{Should You Truncate the Y-Axis?}}}]{slides/Should-You-Truncate-the-YAxis.pdf}
+\includepdf[pages=5-, nup=2x2, frame, delta=10pt 10pt, scale=0.85, pagecommand={}]{slides/Should-You-Truncate-the-YAxis.pdf}
+
+\includepdf[pages=1-4, nup=2x2, frame, delta=10pt 10pt, scale=0.85, offset=0 3.5cm,
+  addtotoc={1,section,1,{LLM Tool Calling},app:llm},
+  pagecommand={}, picturecommand*={\slideheading{\slidesection{LLM Tool Calling}}}]{slides/LLM-Tool-Calling.pdf}
+\includepdf[pages=5-, nup=2x2, frame, delta=10pt 10pt, scale=0.85, pagecommand={}]{slides/LLM-Tool-Calling.pdf}
+```
 
 <!-- Each included page carries its own `title:`, and the last one read wins.
      Re-assert the dossier's title here, after all includes, so the PDF cover is correct. -->

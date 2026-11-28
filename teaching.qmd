@@ -15,14 +15,12 @@ The lesson abides by the principles from CTML, except for one intentional violat
 - identify where a lesson violates CTML
 
 ::: {.content-visible when-format="html"}
-<!-- Interactive Y-axis slider from sandbox.qmd goes here -->
-
 {{< slides "slides/Should-You-Truncate-the-YAxis.pdf" title="Should You Truncate the Y-Axis? slides" >}}
 
 :::
 
 ::: {.content-visible when-format="pdf"}
-*Interactive y-axis demo and slides available on the [online dossier](https://emily-atyeo.github.io/teaching-dossier/teaching.html).*
+*Slides included in the Appendix, and available interactively on the [online dossier](https://emily-atyeo.github.io/teaching-dossier/teaching.html).*
 :::
 
 ---
@@ -44,7 +42,7 @@ The lesson uses a local news story about an AI agent incident as a narrative exa
 :::
 
 ::: {.content-visible when-format="pdf"}
-*Slides available on the [online dossier](https://emily-atyeo.github.io/teaching-dossier/teaching.html).*
+*Slides included in the Appendix, and available interactively on the [online dossier](https://emily-atyeo.github.io/teaching-dossier/teaching.html).*
 :::
 
 **Anonymous Peer Feedback**
