@@ -5,16 +5,29 @@ website:
   title: "Emily Atyeo | Teaching Dossier"
   site-url: https://emily-atyeo.github.io/teaching-dossier/
   description: "Teaching dossier of Emily Atyeo: computer science, human-computer interaction, data visualization, learning analytics, and AI in education."
-  navbar:
-    left:
+  page-navigation: true
+  sidebar:
+    style: docked
+    search: true
+    contents:
       - href: index.qmd
         text: Home
-      - philo.qmd
-      - genai.qmd
-      - research-teaching.qmd
-      - teaching.qmd
-      - course-design.qmd
-      - course-redesign.qmd
+      - href: philo.qmd
+        text: Teaching Philosophy
+      - section: "Sample Teaching Materials"
+        contents:
+          - href: teaching.qmd
+            text: Teaching
+          - href: course-redesign.qmd
+            text: Course Re-Design
+          - href: course-design.qmd
+            text: "Course & Assessment Design"
+      - href: genai.qmd
+        text: GenAI Strategy
+      - href: research-teaching.qmd
+        text: Research-Informed Teaching
+      - href: references.qmd
+        text: References
 
 format:
   html:
