@@ -1,0 +1,13 @@
+---
+title: "Evidence of Effective Teaching"
+---
+
+## Anonymous Peer Evaluations
+### LLM Tool Calling Lesson
+I co-taught this lesson in CP9101 (Methods of Instruction); the lesson is described in Section 5c. Peers evaluated the lesson anonymously. A selection of their comments is below.
+
+> “Engaging anecdote right at the beginning with Rob Muse malfunction. Minimal text on slides was good for minimizing cognitive overload. The content was presented in coherent narrative, each idea flowed into the next. The core concepts were emphasized numerous times with examples and questions.”
+
+> “Motivating the lesson with a recent news article was a very good idea. The slides and lecture style were easy to follow. The instructors were good at asking follow up questions when students gave answers. I found the activities were mostly well paced/explained for a large class. I also did not know how tool calls worked in LLMs, so that was lovely to learn.”
+
+> “Started with an example and maintained good examples throughout; flow chart is clear, revealed in (reasonably-sized parts) and they talk/explain through it; multiple choice answers kept on the screen, and answer revealed at end; the ‘show with your fingers’ for the multiple choice works for a large class because they immediately followed with raised hands; they made us pair with the person next to us (fine for not a full think-pair-share since the question was easy); they explained the answer to the question; they did tracing; they did an activity where the steps were put in order”

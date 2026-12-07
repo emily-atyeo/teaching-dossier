@@ -42,7 +42,3 @@ The lesson uses a local news story about an AI agent incident as a narrative exa
 ::: {.content-visible when-format="pdf"}
 *Slides included in the Appendix, and available interactively on the [online dossier](https://emily-atyeo.github.io/teaching-dossier/teaching.html).*
 :::
-
-**Anonymous Peer Feedback**
-
-> "Engaging anecdote right at the beginning with Rob Muse malfunction. Minimal text on slides was good for minimizing cognitive overload. The content was presented in coherent narrative, each idea flowed into the next. The core concepts were emphasized numerous times with examples and questions."

@@ -18,7 +18,7 @@ format:
 
 # Teaching Philosophy
 
-{{< include index.qmd >}}
+{{< include philosophy.qmd >}}
 
 # Research-Informed Teaching
 
@@ -27,6 +27,10 @@ format:
 # Generative AI Strategy
 
 {{< include genai.qmd >}}
+
+# Evidence of Effective Teaching
+
+{{< include evidence.qmd >}}
 
 # Data Visualization (Course Design)
 

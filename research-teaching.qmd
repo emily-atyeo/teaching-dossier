@@ -2,9 +2,14 @@
 title: "Research-Informed Teaching"
 ---
 
-(Atyeo et al., 2027)
-(Carless & Boud, 2018)
-(Nicol & Macfarlane-Dick, 2006)
-(Pammer-Schindler & Prilla, 2021)
+In my research, I design visual feedback meant to support deep reflection and feedback literacy (Figure 1; Atyeo et al., 2027). Learners have an everyday text conversation with an AI-simulated person, then explore visualizations of the responsive behaviours in their own replies and reflect on those behaviours. I vary the design of the visualizations and study how learners appreciate, judge, feel about, and plan to act on what they see, and how deeply they reflect. The overarching aim is to support human-human interaction. The hope is that learners come away responding better to the people in their lives. I take my research into teaching as a lens. Not particularly through the interactive displays or the code themselves, but through humans.
+
+## Responsive Communication
+Responsive communication is when people respond in ways that make others feel understood, validated, and cared for (Reis & Shaver, 1988). When people are met with responsiveness, they feel more connected and, in turn, more hopeful about what they can achieve (Merolla et al., 2024). There is reciprocity to responsiveness. When people feel cared for, they care back (Canevello & Crocker, 2010). That is the hope behind my research and teaching.
+
+## Feedback Literacy
+Feedback literacy is the capacity to make sense of feedback and use it (Carless & Boud, 2018). Feedback literacy has four features: appreciating feedback, making judgements, and managing affect, which together support the fourth, taking action (Carless & Boud, 2018). In this student-centred view, feedback is a process within the student, not a product delivered to them (Tsai, 2022). Students are agents of their learning. I follow this view when I share feedback, whether through visualization or words. For teachers, this view means sharing feedback with sensitivity and treating the exchange of feedback as a partnership with students (Carless & Winstone, 2023). 
+
 
 ![Constellation visualization of responsive communication behaviours.](images/constellation.png){.constellation-fig}
+Figure 1. Constellation visualization of responsive communication behaviours.

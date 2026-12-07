@@ -15,12 +15,16 @@ website:
     background: "#ffffff"
     foreground: "#1f2937"
     right:
-      - text: Philosophy
+      - text: Contents
         href: index.qmd
+      - text: Philosophy
+        href: philosophy.qmd
       - text: Research
         href: research-teaching.qmd
       - text: GenAI
         href: genai.qmd
+      - text: Evidence
+        href: evidence.qmd
       - text: Materials
         menu:
           - text: "Data Visualization (Course Design)"
