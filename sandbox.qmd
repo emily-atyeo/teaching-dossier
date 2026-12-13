@@ -42,7 +42,7 @@ Plot.plot({
       // Draw bars from the visible axis floor so they never spill below it
       y1: yMin,
       y2: "score",
-      fill: "#0f766e",
+      fill: "#6B4FA0",
       tip: true
     }),
     Plot.text(data, {
@@ -51,7 +51,7 @@ Plot.plot({
       text: d => `${d.score}%`,
       dy: -8
     }),
-    Plot.ruleY([yMin], { stroke: yMin > 0 ? "#b5523b" : "currentColor", strokeWidth: 1.5 })
+    Plot.ruleY([yMin], { stroke: yMin > 0 ? "#E6A0B5" : "currentColor", strokeWidth: 1.5 })
   ]
 })
 ```

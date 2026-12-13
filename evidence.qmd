@@ -4,7 +4,7 @@ title: "Evidence of Effective Teaching"
 
 ## Anonymous Peer Evaluations
 ### LLM Tool Calling Lesson
-I co-taught this lesson in CP9101 (Methods of Instruction); the lesson is described in Section 5c. Peers evaluated the lesson anonymously. A selection of their comments is below.
+Evaluations from a lesson co-taught in CP9101 (Methods of Instruction); the lesson is described in Section 5c. Peers evaluated the lesson anonymously. A selection of their comments is below.
 
 > “Engaging anecdote right at the beginning with Rob Muse malfunction. Minimal text on slides was good for minimizing cognitive overload. The content was presented in coherent narrative, each idea flowed into the next. The core concepts were emphasized numerous times with examples and questions.”
 

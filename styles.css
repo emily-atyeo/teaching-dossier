@@ -3,6 +3,38 @@
   --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --font-body: "Karla", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --bs-body-font-family: var(--font-body);
+
+  /* Color palette: Lavender Fields (soft, floral, restful) */
+  --background: #F6F3FA;
+  --text: #2A2238;
+  --primary: #6B4FA0;
+  --accent: #E6A0B5;
+  --surface: #ECE6F4;
+
+  /* Derived from the palette, not new colors */
+  --text-muted: rgba(42, 34, 56, 0.68);
+  --border: rgba(42, 34, 56, 0.15);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--text);
+}
+
+/* Accent pink is too light for text on this background: use it for decoration only */
+a {
+  color: var(--primary);
+  text-decoration-color: var(--accent);
+}
+
+a:hover {
+  color: var(--text);
+  text-decoration-color: var(--primary);
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--primary);
 }
 
 body,
@@ -10,6 +42,17 @@ body,
 .dropdown-menu,
 footer.footer {
   font-family: var(--font-body);
+}
+
+/* Lux tracks all body text out by 1px; reading text gets normal spacing,
+   and the nav keeps the wide tracking explicitly */
+body {
+  letter-spacing: normal;
+}
+
+.navbar .nav-link,
+.navbar .dropdown-item {
+  letter-spacing: 1px;
 }
 
 h1, h2, h3, h4, h5, h6,
@@ -29,24 +72,61 @@ h1, h2, h3, h4, h5, h6,
   display: flex;
   flex-direction: column;
   line-height: 1.15;
-  font-size: 1.25rem;
+  /* The site name: title case as written (Lux uppercases the whole navbar),
+     normal tracking, larger than Bootstrap's brand size. The
+     caption below sets its own size, spacing and capitals. */
+  font-size: 1.5rem;
   font-weight: 600;
+  text-transform: none;
+  letter-spacing: normal;
 }
 
 .navbar-title::after {
   content: "TEACHING DOSSIER";
+  margin-top: 0.3rem; /* keeps the name's descenders (the y's) clear of it */
   font-size: 0.65rem;
   letter-spacing: 0.12em;
-  color: #6c757d;
+  color: var(--text-muted);
   font-weight: 400;
 }
-/* Lesson/section headings: sentence case, a step below the all-caps h1 page title */
+/* Long unbroken strings (DOI URLs in References) wrap instead of
+   pushing the page wider than a phone screen */
+main {
+  overflow-wrap: break-word;
+}
+
+/* Page titles: title case as written, no extra tracking, the largest heading.
+   Scales down a little on narrow screens so long titles don't crowd the column. */
+main h1,
+main h1.title {
+  text-transform: none;
+  letter-spacing: normal;
+  font-size: clamp(2.3rem, 1.9rem + 1.6vw, 2.75rem);
+  line-height: 1.15;
+}
+
+/* Section headings: sentence case, a clear step below the h1 page title */
 main h2 {
   text-transform: none;
   letter-spacing: 0.01em;
-  font-size: 1.45rem;
+  font-size: 1.9rem;
   margin-top: 3rem;
   margin-bottom: 0.5rem;
+}
+
+/* Sub-headings: title case as written, a clear step below h2 */
+main h3,
+main h4,
+main h5,
+main h6 {
+  text-transform: none;
+  letter-spacing: 0.01em;
+}
+
+main h3 {
+  font-size: 1.4rem;
+  margin-top: 1.75rem;
+  margin-bottom: 0.4rem;
 }
 
 /* Keep intro lines (e.g. "Learning Goals") close to the list they introduce */
@@ -62,7 +142,7 @@ main .pdf-slides {
 /* Make bold labels stand out */
 strong {
   font-weight: 700;
-  color: #1a1a1a;
+  color: var(--text);
 }
 
 #title-block-header {
@@ -82,6 +162,35 @@ footer.footer .nav-footer p {
   margin-bottom: 0;
 }
 
+/* Sticky footer: on short pages the content area grows so the footer
+   sits at the bottom of the viewport. main lives inside #quarto-content
+   (a grid), so the flex growth goes on that wrapper, the body's child.
+   min-height: 0 drops Quarto's calc(100vh - 132px) guess, which assumed
+   a fixed footer height. */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+#quarto-content {
+  flex: 1 0 auto;
+  min-height: 0;
+}
+
+/* Below lg, Quarto stacks the three footer slots at full width with margins;
+   the left and centre slots are empty here, so drop them. */
+@media (max-width: 991.98px) {
+  footer.footer .nav-footer-left,
+  footer.footer .nav-footer-center {
+    display: none;
+  }
+
+  footer.footer .nav-footer-right {
+    margin-bottom: 0;
+  }
+}
+
 p:has(+ blockquote) {
   margin-bottom: 0.4rem;
 }
@@ -93,20 +202,27 @@ blockquote p {
 }
 
 blockquote {
-  border-left: 3px solid #dee2e6;
+  border-left: 3px solid var(--accent);
   padding-top: 0.25rem;
   padding-bottom: 0.25rem;
 }
 
+/* Pandoc puts the class on the <img> itself here (no figure wrapper),
+   so target both forms. Full column width; the caption line drops below. */
+img.constellation-fig,
 .constellation-fig img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 0.5rem;
   border-radius: 6px;
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  box-shadow: 0 8px 24px rgba(42, 34, 56, 0.12);
 }
 
 .pdf-viewer {
-  border: 1px solid #dee2e6;
+  border: 1px solid var(--border);
   margin-bottom: 0.75rem;
-  background: #fff;
+  background: var(--surface);
 }
 
 .pdf-viewer.portrait {
@@ -125,16 +241,21 @@ blockquote {
   align-items: center;
   gap: 1.25rem;
   padding: 0.6rem;
-  border-top: 1px solid #dee2e6;
+  border-top: 1px solid var(--border);
   font-size: 0.9rem;
 }
 
 .pdf-controls button {
-  background: #fff;
-  border: 1px solid #dee2e6;
+  background: var(--background);
+  border: 1px solid var(--border);
   padding: 0.3rem 0.75rem;
   cursor: pointer;
   color: inherit;
+}
+
+.pdf-controls button:hover:not(:disabled) {
+  border-color: var(--primary);
+  color: var(--primary);
 }
 
 .pdf-controls button:disabled {
@@ -161,4 +282,188 @@ blockquote {
 
 .dossier-toc a:hover {
   text-decoration: underline;
+}
+
+.reference-list p {
+  padding-left: 2em;
+  text-indent: -2em;
+}
+/* Homepage constellation: a decorative map of the pages. The list stays
+   the navigation.
+   At 1100px and wider it sits beside the list in a two-column grid inside
+   the normal content column (from 1100px the column is at its full
+   ~800px, so the list keeps ~365px and its longest entry doesn't wrap).
+   Narrower, it sits centred under the list at about 340px.
+   Interactivity depends on the input, not the width: where the device
+   can hover, hovering or focusing highlights a star and stars are links;
+   on touch screens, tapping a star highlights it without navigating and
+   tapping elsewhere clears it (see the script in index.qmd). */
+.toc-constellation-wrap {
+  max-width: 340px;
+  margin: 1rem auto 0;
+}
+
+/* Narrow screens: the homepage is one centred column. The title is
+   centred; the list shrinks to its content width and is centred as a
+   block, with its text still left-aligned so the numbers line up. */
+@media (max-width: 1099.98px) {
+  .home #title-block-header {
+    text-align: center;
+  }
+
+  .home .dossier-toc {
+    width: fit-content;
+    max-width: 100%;
+    margin-inline: auto;
+  }
+
+  /* The drawing is scaled to 340/400 here; keep the lines at 1px */
+  .toc-constellation-lines line {
+    stroke-width: 1.18;
+  }
+}
+
+@media (min-width: 1100px) {
+  .toc-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 400px);
+    gap: 2rem;
+    align-items: center;
+  }
+
+  .toc-constellation-wrap {
+    max-width: none;
+    margin: 0;
+  }
+}
+
+.toc-constellation {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+/* Hairline lines in the border colour, always visible. A highlighted
+   page's own lines turn the primary purple. */
+.toc-constellation-lines {
+  pointer-events: none;
+}
+
+.toc-constellation-lines line {
+  stroke: var(--border);
+  stroke-width: 1;
+  stroke-linecap: round;
+}
+
+.toc-constellation-lines line.is-lit {
+  stroke: var(--primary);
+}
+
+.toc-constellation .star {
+  fill: var(--primary);
+}
+
+/* Scales around the star's centre; the star and glow are symmetric,
+   so the centre of their bounding box is the star's point of origin.
+   The stars stay fully opaque so lines never show through them. */
+.toc-constellation .star-body,
+.toc-constellation .star-twinkle {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* Hover glow: a soft, light purple haze, so the star seems to brighten */
+.toc-constellation .star-glow {
+  fill: var(--primary);
+  filter: url(#star-blur);
+  opacity: 0;
+}
+
+/* Invisible target so the small stars are easy to point at */
+.toc-constellation .star-hit {
+  fill: transparent;
+}
+
+.toc-constellation text {
+  font-family: var(--font-body);
+  font-size: 13px;
+  fill: var(--text);
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* The site's link underline would otherwise reach the star labels */
+.toc-constellation a {
+  cursor: pointer;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Stars are out of the tab order (tabindex="-1"), so they only take focus
+   from a tap or click; the highlight shows that, not a focus box */
+.toc-constellation a:focus {
+  outline: none;
+}
+
+/* On touch screens a star is tapped to highlight it, not followed */
+@media (hover: none) {
+  .toc-constellation a {
+    cursor: default;
+  }
+}
+
+.toc-constellation .is-active .star-body {
+  transform: scale(1.2);
+}
+
+.toc-constellation .is-active .star-glow {
+  opacity: 0.35;
+}
+
+.toc-constellation .is-active text {
+  opacity: 1;
+}
+
+.dossier-toc a.is-active {
+  text-decoration: underline;
+}
+
+/* Motion only when the visitor hasn't asked for less: the lines drawing
+   in once on load, a slow, out-of-sync twinkle (a slight swell in size)
+   and eased hover changes. With reduced motion the lines are simply
+   there, the stars sit still and hover changes are instant. */
+@media (prefers-reduced-motion: no-preference) {
+  /* The twinkle is a slight swell in size, not a fade */
+  .toc-constellation .star-twinkle {
+    animation: star-twinkle var(--tw, 6s) ease-in-out var(--td, 0s) infinite;
+  }
+
+  /* Steady while highlighted */
+  .toc-constellation .is-active .star-twinkle {
+    animation: none;
+  }
+
+  .toc-constellation .star-body,
+  .toc-constellation .star-glow,
+  .toc-constellation text {
+    transition: transform 0.4s ease, opacity 0.4s ease;
+  }
+
+  .toc-constellation-lines line {
+    transition: stroke 0.4s ease;
+    /* pathLength="1" (set by the script) makes one dash the whole line */
+    stroke-dasharray: 1;
+    animation: line-draw 0.6s ease-out var(--ld, 0s) both;
+  }
+}
+
+@keyframes line-draw {
+  from { stroke-dashoffset: 1; }
+  to   { stroke-dashoffset: 0; }
+}
+
+@keyframes star-twinkle {
+  0%, 100% { transform: scale(1); }
+  50%      { transform: scale(1.08); }
 }

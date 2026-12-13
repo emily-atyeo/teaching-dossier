@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: _site
+  render:
+    - "*.qmd"
+    - "!sandbox.qmd"
   resources:
     - slides/*.pdf
 
@@ -12,8 +15,9 @@ website:
   search: false
   navbar:
     title: "Emily Atyeo"
-    background: "#ffffff"
-    foreground: "#1f2937"
+    collapse-below: xl
+    background: "#F6F3FA"
+    foreground: "#2A2238"
     right:
       - text: Contents
         href: index.qmd
@@ -41,12 +45,12 @@ website:
         aria-label: Download full dossier (PDF)
   page-footer:
     border: true
-    background: "#ffffff"
-    right: "Last updated: November 2026"
+    background: "#F6F3FA"
+    right: "Last updated: December 2026"
 
 format:
   html:
-    theme: lux
+    theme: [lux, theme.scss]
     css: styles.css
     include-in-header:
       text: |

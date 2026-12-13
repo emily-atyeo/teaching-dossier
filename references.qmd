@@ -1,22 +1,26 @@
 ---
 title: "References"
+link-external-newwindow: true
 ---
-Atyeo, E., Rezaiefar, R., Ramaswamy, M., & Raman, P. (2027, April 14–18). Designing visual feedback for evaluative judgement: Interpretive compromises in professions education [Poster presentation accepted]. American Educational Research Association Annual Meeting, Toronto, ON, Canada.
 
-Canevello, A., & Crocker, J. (2010). Creating good relationships: Responsiveness, relationship quality, and interpersonal goals. Journal of Personality and Social Psychology, 99(1), 78–106. https://doi.org/10.1037/a0018186
+::: {.reference-list}
 
-Carless, D., & Boud, D. (2018). The development of student feedback literacy: Enabling uptake of feedback. Assessment & Evaluation in Higher Education, 43(8), 1315–1325. https://doi.org/10.1080/02602938.2018.1463354
+Atyeo, E., Rezaiefar, R., Ramaswamy, M., & Raman, P. (2027, April 14–18). *Designing visual feedback for evaluative judgement: Interpretive compromises in professions education* [Poster presentation]. American Educational Research Association Annual Meeting, Toronto, ON, Canada.
 
-Carless, D., & Winstone, N. (2023). Teacher feedback literacy and its interplay with student feedback literacy. Teaching in Higher Education, 28(1), 150–163. https://doi.org/10.1080/13562517.2020.1782372
+Canevello, A., & Crocker, J. (2010). Creating good relationships: Responsiveness, relationship quality, and interpersonal goals. *Journal of Personality and Social Psychology, 99*(1), 78–106. <https://doi.org/10.1037/a0018186>
 
-Fink, L. D. (2003). A self-directed guide to designing courses for significant learning. Dee Fink & Associates.
+Carless, D., & Boud, D. (2018). The development of student feedback literacy: Enabling uptake of feedback. *Assessment & Evaluation in Higher Education, 43*(8), 1315–1325. <https://doi.org/10.1080/02602938.2018.1463354>
 
-Merolla, A. J., Neubauer, A. B., & Otmar, C. D. (2024). Responsiveness, social connection, hope, and life satisfaction in everyday social interaction: An experience sampling study. Journal of Happiness Studies, 25(1–2), 7. https://doi.org/10.1007/s10902-024-00710-5
+Carless, D., & Winstone, N. (2023). Teacher feedback literacy and its interplay with student feedback literacy. *Teaching in Higher Education, 28*(1), 150–163. <https://doi.org/10.1080/13562517.2020.1782372>
 
-Reis, H. T., & Shaver, P. (1988). Intimacy as an interpersonal process. In S. Duck (Ed.), Handbook of personal relationships: Theory, research, and interventions (pp. 367–389). Wiley.
+Merolla, A. J., Neubauer, A. B., & Otmar, C. D. (2024). Responsiveness, social connection, hope, and life satisfaction in everyday social interaction: An experience sampling study. *Journal of Happiness Studies, 25*(1–2), Article 7. <https://doi.org/10.1007/s10902-024-00710-5>
 
-Tai, J., Ajjawi, R., Boud, D., Dawson, P., & Panadero, E. (2018). Developing evaluative judgement: Enabling students to make decisions about the quality of work. Higher Education, 76(3), 467–481. https://doi.org/10.1007/s10734-017-0220-3
+Reis, H. T., & Shaver, P. (1988). Intimacy as an interpersonal process. In S. Duck (Ed.), *Handbook of personal relationships: Theory, research, and interventions* (pp. 367–389). Wiley.
 
-Tsai, Y.-S. (2022). Why feedback literacy matters for learning analytics. Proceedings of the 16th International Conference of the Learning Sciences – ICLS 2022, 27–34.
+Tai, J., Ajjawi, R., Boud, D., Dawson, P., & Panadero, E. (2018). Developing evaluative judgement: Enabling students to make decisions about the quality of work. *Higher Education, 76*(3), 467–481. <https://doi.org/10.1007/s10734-017-0220-3>
 
-Wood, D., Bruner, J. S., & Ross, G. (1976). The role of tutoring in problem solving. Journal of Child Psychology and Psychiatry, 17(2), 89–100. https://doi.org/10.1111/j.1469-7610.1976.tb00381.x
+Tsai, Y.-S. (2022). Why feedback literacy matters for learning analytics. *Proceedings of the 16th International Conference of the Learning Sciences – ICLS 2022*, 27–34.
+
+Wood, D., Bruner, J. S., & Ross, G. (1976). The role of tutoring in problem solving. *Journal of Child Psychology and Psychiatry, 17*(2), 89–100. <https://doi.org/10.1111/j.1469-7610.1976.tb00381.x>
+
+:::

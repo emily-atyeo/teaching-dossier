@@ -1,0 +1,36 @@
+/*-- scss:defaults --*/
+// Color palette: Lavender Fields (soft, floral, restful)
+$lf-background: #F6F3FA;
+$lf-text:       #2A2238;
+$lf-primary:    #6B4FA0;
+$lf-accent:     #E6A0B5;
+$lf-surface:    #ECE6F4;
+
+$body-bg:          $lf-background;
+$body-color:       $lf-text;
+$headings-color:   $lf-text;
+$primary:          $lf-primary;
+$secondary:        $lf-surface;
+$link-color:       $lf-primary;
+$link-hover-color: $lf-text;
+$border-color:     rgba($lf-text, 0.15);
+$text-muted:       rgba($lf-text, 0.68);
+
+$navbar-bg:        $lf-background;
+$navbar-fg:        $lf-text;
+$navbar-hl:        $lf-primary;
+$footer-bg:        $lf-background;
+$footer-fg:        rgba($lf-text, 0.68);
+
+$dropdown-bg:               $lf-background;
+$dropdown-link-color:       $lf-text;
+$dropdown-link-hover-color: $lf-primary;
+$dropdown-link-hover-bg:    $lf-surface;
+$dropdown-border-color:     rgba($lf-text, 0.15);
+
+$code-color:       $lf-primary;
+$code-bg:          $lf-surface;
+$code-block-bg:    $lf-surface;
+$table-color:      $lf-text;
+$input-bg:         $lf-background;
+$input-color:      $lf-text;

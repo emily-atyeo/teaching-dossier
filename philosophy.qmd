@@ -6,7 +6,7 @@ I came to computer science through the digital humanities, where I spent much ti
 
 This humanistic perspective makes three common assumptions about doing computer science difficult to accept: that a program that works is finished; that where the data came from does not matter; and that struggling means you do not have what it takes. I have heard each of them from fellow students and have held some myself; the third I held the longest. Each one settles in advance a question students could answer with their own evaluative judgement: their capacity to assess the quality of their own work and that of others (Tai et al., 2018).
 
-## Teaching Philosophy
+## Historical Habits
 My teaching answers each assumption with a habit from history: evaluating evidence, tracing provenance, and recognizing contingency.
 
 **Evidence**. To many historians, evidence is a relation, not a material: a source counts only against a specific claim, and only as far as it reaches. A program that passes its tests has shown it works on those inputs. When a student claims it works in general, the claim is about inputs not covered by the tests. So in my courses, students will test each other’s programs: each will try to break a classmate’s submission, and report what occurred. The class will find the limits of the evidence.
