@@ -12,5 +12,4 @@ title: "Table of Contents"
     - [Computer Science I (Course Redesign)](course-redesign.qmd)
     - [Sample Lessons](teaching.qmd)
 6. [References](references.qmd)
-7. Appendix
 :::
