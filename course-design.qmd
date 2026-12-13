@@ -1,5 +1,6 @@
 ---
 title: "Data Visualization (Course Design)"
+pagetitle: "Data Visualization (Course Design) | Emily Atyeo"
 ---
 
 ## Resources

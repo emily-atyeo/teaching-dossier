@@ -1,3 +1,4 @@
 ---
 title: "Generative AI Strategy"
+pagetitle: "Generative AI Strategy | Emily Atyeo"
 ---

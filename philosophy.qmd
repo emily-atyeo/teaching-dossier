@@ -1,5 +1,6 @@
 ---
 title: "Teaching Philosophy"
+pagetitle: "Teaching Philosophy | Emily Atyeo"
 ---
 
 I came to computer science through the digital humanities, where I spent much time thinking about history, people, bias, and government intelligence. I study history to understand people I will never meet. I spent ten years in theatre, most happily as a stage manager, to understand the ones in front of me.

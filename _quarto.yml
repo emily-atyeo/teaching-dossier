@@ -59,4 +59,6 @@ format:
         <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Karla&display=swap">
     toc: false
     number-sections: false
-    pagetitle: "Emily Atyeo | Teaching Dossier"
+    # Each page sets its own full title ("Page | Emily Atyeo"); stop Quarto
+    # appending " – <website title>" to it.
+    title-prefix: ""

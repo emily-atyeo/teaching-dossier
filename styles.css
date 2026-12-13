@@ -215,49 +215,6 @@ img.constellation-fig,
   box-shadow: 0 8px 24px rgba(42, 34, 56, 0.12);
 }
 
-.pdf-viewer {
-  border: 1px solid var(--border);
-  margin-bottom: 0.75rem;
-  background: var(--surface);
-}
-
-.pdf-viewer.portrait {
-  max-width: 700px;
-}
-
-.pdf-canvas {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-.pdf-controls {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 1.25rem;
-  padding: 0.6rem;
-  border-top: 1px solid var(--border);
-  font-size: 0.9rem;
-}
-
-.pdf-controls button {
-  background: var(--background);
-  border: 1px solid var(--border);
-  padding: 0.3rem 0.75rem;
-  cursor: pointer;
-  color: inherit;
-}
-
-.pdf-controls button:hover:not(:disabled) {
-  border-color: var(--primary);
-  color: var(--primary);
-}
-
-.pdf-controls button:disabled {
-  opacity: 0.4;
-  cursor: default;
-}
 /* Homepage table of contents */
 .dossier-toc ol {
   font-size: 1.15rem;

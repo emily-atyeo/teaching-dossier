@@ -1,5 +1,6 @@
 ---
 title: "Table of Contents"
+pagetitle: "Teaching Dossier | Emily Atyeo"
 body-classes: home
 ---
 

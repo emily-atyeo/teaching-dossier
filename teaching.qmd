@@ -1,5 +1,6 @@
 ---
 title: "Sample Lessons"
+pagetitle: "Sample Lessons | Emily Atyeo"
 ---
 
 ## Should You Truncate the Y-Axis?

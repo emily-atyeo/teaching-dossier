@@ -1,5 +1,6 @@
 ---
 title: "References"
+pagetitle: "References | Emily Atyeo"
 link-external-newwindow: true
 ---
 
