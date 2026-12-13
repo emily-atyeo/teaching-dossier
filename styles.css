@@ -1,3 +1,30 @@
+/* Font pairing: Quiet Luxury (Cormorant Garamond display, Karla body) */
+:root {
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-body: "Karla", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --bs-body-font-family: var(--font-body);
+}
+
+body,
+.navbar,
+.dropdown-menu,
+footer.footer {
+  font-family: var(--font-body);
+}
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6,
+.title,
+.navbar-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+}
+
+/* Only weight 600 of Cormorant Garamond is loaded; keep the small caption in Karla */
+.navbar-title::after {
+  font-family: var(--font-body);
+}
+
 .navbar-title {
   display: flex;
   flex-direction: column;
