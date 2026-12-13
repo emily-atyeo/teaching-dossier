@@ -42,7 +42,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-15d0908c1f506398ad7cdb2260fcbc5a.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-7aa0c04656170092ab9591677c1e295e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "language": {
     "search-no-results-text": "No results",
@@ -66,11 +66,11 @@ ul.task-list li input[type="checkbox"] {
 <link rel="stylesheet" href="styles.css">
 </head>
 
-<body class="nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<body class="nav-fixed home fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
+    <nav class="navbar navbar-expand-xl " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
@@ -164,6 +164,7 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<div class="toc-layout">
 <div class="dossier-toc">
 <ol type="1">
 <li><a href="./philosophy.html">Teaching Philosophy</a></li>
@@ -178,6 +179,275 @@ ul.task-list li input[type="checkbox"] {
 </ul></li>
 <li><a href="./references.html">References</a></li>
 </ol>
+</div>
+<!-- ============================================================
+     CONSTELLATION THEMES: edit this table to change the drawing.
+     One entry per page. The name must match the star's label in the
+     SVG below (e.g. "Course Design"). Themes are compared ignoring
+     case. Lines join the pages into one figure using their strongest
+     shared-theme links (ties go to the shorter line), and a page's star
+     grows with its number of themes. Leave a page's list empty to give
+     it a small star of its own, with no lines.
+     ============================================================ -->
+<script type="application/json" id="constellation-themes">
+{
+  "Philosophy":      ["evidence", "provenance", "contingency", "evaluative judgement", "scaffolding", "feedback", "agency"],
+  "Research":        ["feedback", "affect", "evaluative judgement", "reflection"],
+  "GenAI":           ["GenAI", "evidence", "provenance", "contingency", "agency"],
+  "Evidence":        ["feedback", "active learning"],
+  "Course Design":   ["provenance", "affect", "feedback", "GenAI", "evidence", "deceptive data visualization"],
+  "Course Redesign": ["GenAI", "scaffolding", "evidence", "reflection"],
+  "Sample Lessons":  ["evidence", "active learning", "GenAI", "evaluative judgement", "deceptive data visualization"],
+  "References":      []
+}
+</script>
+<!-- Decorative map of the pages: the list above is the navigation.
+     One star per page, placed by hand here; the script below sizes the
+     stars and draws the lines from the theme table above.
+     The SVG is hidden from screen readers, and the stars are skipped by
+     keyboard focus. Each star sets its own twinkle timing (--tw duration,
+     --td delay) so they stay out of sync. -->
+<div class="toc-constellation-wrap" aria-hidden="true">
+<svg class="toc-constellation" viewbox="0 0 400 380" focusable="false">
+  <defs>
+    <!-- Four-pointed star with concave sides, as in the research figure.
+         Radius 10; the script scales each star to its size. -->
+    <path id="star" d="M0,-10 Q1.6,-1.6 10,0 Q1.6,1.6 0,10 Q-1.6,1.6 -10,0 Q-1.6,-1.6 0,-10Z"></path>
+    <filter id="star-blur" x="-100%" y="-100%" width="300%" height="300%">
+      <fegaussianblur stddeviation="4"></fegaussianblur>
+    </filter>
+  </defs>
+
+  <!-- Filled in by the script -->
+  <g class="toc-constellation-lines"></g>
+
+  <g class="toc-constellation-stars">
+    <a href="philosophy.html" tabindex="-1" data-page="philosophy" transform="translate(90 70)" style="--tw: 6.2s; --td: -1.3s">
+      <circle class="star-hit" r="16"></circle>
+      <g class="star-body"><circle class="star-glow" r="14"></circle><g class="star-twinkle"><use class="star" href="#star"></use></g></g>
+      <text y="-20" text-anchor="middle">Philosophy</text>
+    </a>
+    <a href="research-teaching.html" tabindex="-1" data-page="research-teaching" transform="translate(250 45)" style="--tw: 7.4s; --td: -4.1s">
+      <circle class="star-hit" r="16"></circle>
+      <g class="star-body"><circle class="star-glow" r="14"></circle><g class="star-twinkle"><use class="star" href="#star"></use></g></g>
+      <text y="-20" text-anchor="middle">Research</text>
+    </a>
+    <a href="genai.html" tabindex="-1" data-page="genai" transform="translate(330 150)" style="--tw: 5.6s; --td: -2.7s">
+      <circle class="star-hit" r="16"></circle>
+      <g class="star-body"><circle class="star-glow" r="14"></circle><g class="star-twinkle"><use class="star" href="#star"></use></g></g>
+      <text y="-20" text-anchor="middle">GenAI</text>
+    </a>
+    <a href="evidence.html" tabindex="-1" data-page="evidence" transform="translate(55 215)" style="--tw: 8.1s; --td: -0.4s">
+      <circle class="star-hit" r="16"></circle>
+      <g class="star-body"><circle class="star-glow" r="14"></circle><g class="star-twinkle"><use class="star" href="#star"></use></g></g>
+      <text y="30" text-anchor="middle">Evidence</text>
+    </a>
+    <a href="course-design.html" tabindex="-1" data-page="course-design" transform="translate(255 245)" style="--tw: 5.2s; --td: -3.3s">
+      <circle class="star-hit" r="16"></circle>
+      <g class="star-body"><circle class="star-glow" r="14"></circle><g class="star-twinkle"><use class="star" href="#star"></use></g></g>
+      <text x="15" y="4">Course Design</text>
+    </a>
+    <a href="course-redesign.html" tabindex="-1" data-page="course-redesign" transform="translate(140 195)" style="--tw: 7.0s; --td: -1.9s">
+      <circle class="star-hit" r="16"></circle>
+      <g class="star-body"><circle class="star-glow" r="14"></circle><g class="star-twinkle"><use class="star" href="#star"></use></g></g>
+      <text x="-15" y="4" text-anchor="end">Course Redesign</text>
+    </a>
+    <a href="teaching.html" tabindex="-1" data-page="teaching" transform="translate(225 330)" style="--tw: 6.0s; --td: -4.6s">
+      <circle class="star-hit" r="16"></circle>
+      <g class="star-body"><circle class="star-glow" r="14"></circle><g class="star-twinkle"><use class="star" href="#star"></use></g></g>
+      <text y="28" text-anchor="middle">Sample Lessons</text>
+    </a>
+    <a href="references.html" tabindex="-1" data-page="references" transform="translate(340 310)" style="--tw: 7.8s; --td: -2.2s">
+      <circle class="star-hit" r="16"></circle>
+      <g class="star-body"><circle class="star-glow" r="14"></circle><g class="star-twinkle"><use class="star" href="#star"></use></g></g>
+      <text y="28" text-anchor="middle">References</text>
+    </a>
+  </g>
+</svg>
+</div>
+
+<script>
+(function () {
+  var svg = document.querySelector(".toc-constellation");
+  var data = document.getElementById("constellation-themes");
+  if (!svg || !data) return;
+  var NS = "http://www.w3.org/2000/svg";
+  var table = JSON.parse(data.textContent);
+
+  // Star radius by number of themes: R_MIN to R_MAX across the pages that
+  // have themes; a page with none gets R_EMPTY.
+  var R_MIN = 6, R_MAX = 10, R_EMPTY = 3.5;
+
+  // Lines end GAP units from a star's edge. Labels sit clear of the star
+  // even when it grows by HOVER_SCALE on hover (see styles.css).
+  var GAP = 1, HOVER_SCALE = 1.2;
+
+  // Find each star by its label and record its position and themes.
+  var stars = [];
+  svg.querySelectorAll("[data-page]").forEach(function (el) {
+    var name = el.querySelector("text").textContent.trim();
+    if (!(name in table)) { console.warn("Constellation: no themes listed for", name); }
+    var m = el.transform.baseVal.consolidate().matrix;
+    var themes = {};
+    (table[name] || []).forEach(function (t) { themes[t.trim().toLowerCase()] = true; });
+    stars.push({ el: el, page: el.dataset.page, x: m.e, y: m.f, themes: themes,
+                 count: Object.keys(themes).length });
+  });
+  Object.keys(table).forEach(function (name) {
+    var found = stars.some(function (s) { return s.el.querySelector("text").textContent.trim() === name; });
+    if (!found) console.warn("Constellation: no star labelled", name);
+  });
+
+  // Size the stars.
+  var counts = stars.filter(function (s) { return s.count; }).map(function (s) { return s.count; });
+  var cMin = Math.min.apply(null, counts), cMax = Math.max.apply(null, counts);
+  stars.forEach(function (s) {
+    s.r = !s.count ? R_EMPTY
+        : cMax === cMin ? R_MAX
+        : R_MIN + (R_MAX - R_MIN) * (s.count - cMin) / (cMax - cMin);
+    var clear = s.r * HOVER_SCALE;
+    s.el.querySelector(".star").setAttribute("transform", "scale(" + (s.r / 10).toFixed(3) + ")");
+    s.el.querySelector(".star-glow").setAttribute("r", (s.r * 1.5).toFixed(1));
+    var hit = s.el.querySelector(".star-hit");
+    if (hit) hit.setAttribute("r", Math.max(12, s.r + 6).toFixed(1));
+
+    // Move the label clear of the star: to the side if it has an x offset,
+    // otherwise above or below.
+    var label = s.el.querySelector("text");
+    if (label.hasAttribute("x")) {
+      var side = parseFloat(label.getAttribute("x")) < 0 ? -1 : 1;
+      label.setAttribute("x", (side * (clear + 6)).toFixed(1));
+    } else if (parseFloat(label.getAttribute("y")) < 0) {
+      label.setAttribute("y", (-(clear + 7)).toFixed(1));
+    } else {
+      label.setAttribute("y", (clear + 16).toFixed(1));
+    }
+  });
+
+  // The star's outline (the #star path, radius 10) as a polygon, so a line
+  // can stop just short of the actual edge in its direction: between the
+  // points the concave edge is much closer to the centre than the tips.
+  var outline = [];
+  [[0, -10, 1.6, -1.6, 10, 0], [10, 0, 1.6, 1.6, 0, 10],
+   [0, 10, -1.6, 1.6, -10, 0], [-10, 0, -1.6, -1.6, 0, -10]].forEach(function (q) {
+    for (var k = 0; k < 24; k++) {
+      var t = k / 24, u = 1 - t;
+      outline.push([u * u * q[0] + 2 * u * t * q[2] + t * t * q[4],
+                    u * u * q[1] + 2 * u * t * q[3] + t * t * q[5]]);
+    }
+  });
+  // Distance from the centre to the outline along unit vector (ux, uy).
+  var edgeAt = function (ux, uy) {
+    var best = 10;
+    for (var k = 0; k < outline.length; k++) {
+      var a = outline[k], b = outline[(k + 1) % outline.length];
+      var ex = b[0] - a[0], ey = b[1] - a[1];
+      var den = ux * ey - uy * ex;
+      if (Math.abs(den) < 1e-9) continue;
+      var t = (a[0] * ey - a[1] * ex) / den;     // along the ray
+      var v = (a[0] * uy - a[1] * ux) / den;     // along the segment
+      if (t > 0 && v >= 0 && v <= 1 && t < best) best = t;
+    }
+    return best;
+  };
+
+  // Join the themed pages into one figure with their strongest links: a
+  // maximum spanning tree on shared themes (Kruskal), shorter line first
+  // on ties. Pages with no themes stay unconnected.
+  var themed = stars.filter(function (s) { return s.count; });
+  var dist = function (a, b) { return Math.hypot(a.x - b.x, a.y - b.y); };
+  var edges = [];
+  for (var i = 0; i < themed.length; i++) {
+    for (var j = i + 1; j < themed.length; j++) {
+      var a = themed[i], b = themed[j];
+      var shared = Object.keys(a.themes).filter(function (t) { return b.themes[t]; }).length;
+      if (shared) edges.push({ a: a, b: b, shared: shared, len: dist(a, b) });
+    }
+  }
+  edges.sort(function (p, q) { return q.shared - p.shared || p.len - q.len; });
+  var root = {};
+  var find = function (k) { while (root[k] && root[k] !== k) k = root[k]; return k; };
+  var tree = edges.filter(function (e) {
+    var ra = find(e.a.page), rb = find(e.b.page);
+    if (ra === rb) return false;
+    root[ra] = rb;
+    return true;
+  });
+
+  // Draw the tree, ending each line GAP units from each star's edge. The
+  // lines draw themselves in on load, one after another in tree order
+  // (strongest links first), over about two seconds (see styles.css).
+  var group = svg.querySelector(".toc-constellation-lines");
+  tree.forEach(function (e) {
+    var dx = e.b.x - e.a.x, dy = e.b.y - e.a.y, len = e.len, ux = dx / len, uy = dy / len;
+    var da = edgeAt(ux, uy) * e.a.r / 10 + GAP, db = edgeAt(-ux, -uy) * e.b.r / 10 + GAP;
+    if (da + db >= len) return; // stars too close for a visible line
+    var line = document.createElementNS(NS, "line");
+    line.setAttribute("x1", (e.a.x + ux * da).toFixed(1)); line.setAttribute("y1", (e.a.y + uy * da).toFixed(1));
+    line.setAttribute("x2", (e.b.x - ux * db).toFixed(1)); line.setAttribute("y2", (e.b.y - uy * db).toFixed(1));
+    line.dataset.a = e.a.page; line.dataset.b = e.b.page;
+    line.setAttribute("pathLength", "1");
+    line.style.setProperty("--ld", (0.1 + group.childElementCount * 0.28).toFixed(2) + "s");
+    group.appendChild(line);
+  });
+
+  // Highlighting a page lights its star (glow, growth, label), underlines
+  // its list link and turns the star's own lines purple. Nothing else
+  // changes. How it's triggered depends on the input, not the width:
+  //  - devices that can hover: hovering a star or list link, or focusing a
+  //    list link; the stars are links to their pages;
+  //  - touch screens: tapping a star highlights it without navigating (the
+  //    list is the navigation) and tapping anywhere else clears it.
+  // Focusing a list link (e.g. with a keyboard) highlights on any device.
+  var linesOf = function (page) {
+    return group.querySelectorAll('line[data-a="' + page + '"], line[data-b="' + page + '"]');
+  };
+  var pageOf = function (href) {
+    return (href || "").split(/[?#]/)[0].split("/").pop().replace(/\.(html|qmd)$/, "");
+  };
+  var canHover = window.matchMedia("(hover: hover)").matches;
+  var tapped = null; // the star highlighted by a tap, on touch screens
+
+  document.querySelectorAll(".dossier-toc a").forEach(function (link) {
+    var page = pageOf(link.getAttribute("href"));
+    var star = svg.querySelector('[data-page="' + page + '"]');
+    if (!star) return;
+    var set = function (state) {
+      star.classList.toggle("is-active", state);
+      link.classList.toggle("is-active", state);
+      linesOf(page).forEach(function (l) { l.classList.toggle("is-lit", state); });
+    };
+    star.setHighlight = set;
+    link.addEventListener("focus", function () { set(true); });
+    link.addEventListener("blur", function () { set(false); });
+
+    if (canHover) {
+      link.addEventListener("mouseenter", function () { set(true); });
+      link.addEventListener("mouseleave", function () { set(false); });
+      star.addEventListener("mouseenter", function () { set(true); });
+      star.addEventListener("mouseleave", function () { set(false); });
+    } else {
+      star.addEventListener("click", function (e) {
+        e.preventDefault();
+        if (tapped && tapped !== star) tapped.setHighlight(false);
+        tapped = star;
+        set(true);
+      });
+    }
+  });
+
+  // Clear on any press outside a star. pointerdown rather than click,
+  // because iOS Safari doesn't send clicks on plain page areas to document.
+  if (!canHover) {
+    document.addEventListener("pointerdown", function (e) {
+      if (tapped && !(e.target.closest && e.target.closest(".toc-constellation [data-page]"))) {
+        tapped.setHighlight(false);
+        tapped = null;
+      }
+    });
+  }
+})();
+</script>
 </div>
 
 
@@ -669,7 +939,7 @@ ul.task-list li input[type="checkbox"] {
       &nbsp;
     </div>
     <div class="nav-footer-right">
-<p>Last updated: November 2026</p>
+<p>Last updated: December 2026</p>
 </div>
   </div>
 </footer>
