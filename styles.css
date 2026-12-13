@@ -21,10 +21,9 @@ body {
   color: var(--text);
 }
 
-/* Accent pink is too light for text on this background: use it for decoration only */
 a {
   color: var(--primary);
-  text-decoration-color: var(--accent);
+  text-decoration-color: rgba(107, 79, 160, 0.4);
 }
 
 a:hover {
@@ -195,14 +194,11 @@ p:has(+ blockquote) {
   margin-bottom: 0.4rem;
 }
 
+/* Quarto's theme tints .blockquote text purple; keep quotes in the body colour */
 blockquote,
-.blockquote,
-blockquote p {
-  color: var(--bs-body-color);
-}
-
-blockquote {
-  border-left: 3px solid var(--accent);
+.blockquote {
+  color: var(--text);
+  border-left: 3px solid rgba(107, 79, 160, 0.45);
   padding-top: 0.25rem;
   padding-bottom: 0.25rem;
 }
