@@ -26,6 +26,10 @@
     var prev = root.querySelector(".pdf-slides-prev");
     var next = root.querySelector(".pdf-slides-next");
     var counter = root.querySelector(".pdf-slides-counter");
+    var textLayer = root.querySelector(".pdf-slides-text");
+    var unit = root.dataset.unit || "slide";
+    var Unit = unit.charAt(0).toUpperCase() + unit.slice(1);
+    var deckTitle = root.getAttribute("aria-label");
 
     var pdf = null;
     var current = 1;
@@ -33,7 +37,10 @@
     var pending = null;
 
     function updateControls() {
-      counter.textContent = current + " / " + pdf.numPages;
+      // Shows "3 / 12"; screen readers hear "Slide 3 of 12".
+      counter.innerHTML = '<span class="visually-hidden">' + Unit + ' </span>' + current +
+        '<span aria-hidden="true"> / </span><span class="visually-hidden"> of </span>' + pdf.numPages;
+      canvas.setAttribute("aria-label", deckTitle + ", " + unit + " " + current + " of " + pdf.numPages);
       prev.disabled = current <= 1;
       next.disabled = current >= pdf.numPages;
     }
@@ -44,6 +51,16 @@
         var viewport = page.getViewport({ scale: SCALE });
         canvas.width = viewport.width;
         canvas.height = viewport.height;
+        // The slide's text, for screen readers (the canvas itself is a picture)
+        if (textLayer) {
+          textLayer.textContent = "";
+          page.getTextContent().then(function (tc) {
+            if (num !== current) return;
+            textLayer.textContent = tc.items.map(function (it) {
+              return it.str + (it.hasEOL ? "\n" : "");
+            }).join("").replace(/[ \t]+/g, " ").trim();
+          }).catch(function () {});
+        }
         return page.render({ canvasContext: ctx, viewport: viewport }).promise;
       }).then(function () {
         rendering = false;

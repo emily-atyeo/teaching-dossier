@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Emily Atyeo | Teaching Dossier</title>
+<title>Computer Science I (Course Redesign) | Emily Atyeo</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -126,7 +126,7 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">References</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./full-dossier.pdf"> <i class="bi bi-filetype-pdf" role="img" aria-label="Download full dossier (PDF)">
+    <a class="nav-link" href="./full-dossier.pdf" target="_blank"> <i class="bi bi-filetype-pdf" role="img" aria-label="Open full dossier (PDF, opens in new tab)">
 </i> 
 <span class="menu-text">PDF</span></a>
   </li>  
@@ -164,55 +164,197 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p>Worked with a colleague to redesign elements of TMU’s CPS109 (Computer Science I) course.</p>
-<div class="pdf-viewer portrait" data-pdf="slides/CPS109-Modification.pdf">
-  <canvas class="pdf-canvas"></canvas>
-  <div class="pdf-controls">
-    <button class="pdf-prev" disabled="">← Prev</button>
-    <span class="pdf-page-info">1 / 2</span>
-    <button class="pdf-next">Next →</button>
-  </div>
+<p>I worked with a colleague to redesign elements of an introductory programming course, Computer Science I (CPS109). The course description, learning outcomes, and first eight weeks of content remain unchanged. Our redesign focuses on four changes:</p>
+<ul>
+<li><strong>Content sequence:</strong> moving classes and object-oriented programming from week 12 up to week 9 so students can apply object-oriented programming in their final project.</li>
+<li><strong>Course weighting:</strong> increasing the course assignment from 10% to 15% (adjusting the midterm from 35% to 30%, quizzes from 8% to 7%, and the final exam from 39% to 40%).</li>
+<li><strong>Course assignment:</strong> moving the programming assignment from before the midterm to weeks 9-12, repurposing open post-week 8 lab slots for TA-supported project work, and adding structured guidelines, starter topics, and a brief written reflection.</li>
+<li><strong>GenAI policy:</strong> replacing the original syllabus’s prohibition on GenAI used in coursework with open use and disclosure, aligned with my <span><a href="./genai.html">GenAI strategy</a></span>.</li>
+</ul>
+<details class="course-details">
+<summary>Full course redesign</summary>
+<div class="course-details-body">
+<!-- Shared by the dropdown on course-redesign.qmd and Appendix B of full-dossier.qmd: edit here, both update. -->
+<section id="course-description-unchanged" class="level2">
+<h2 class="anchored" data-anchor-id="course-description-unchanged">Course Description (unchanged)</h2>
+<p>An introductory programming course designed to introduce fundamental Computer Science concepts such as abstraction, modeling, and algorithm design. Emphasis is placed on producing correct software.</p>
+</section>
+<section id="course-learning-outcomes-unchanged" class="level2">
+<h2 class="anchored" data-anchor-id="course-learning-outcomes-unchanged">Course Learning Outcomes (unchanged)</h2>
+<p>At the end of the course, a successful student will be able to:</p>
+<ul>
+<li>Understand, interpret, articulate, and apply a basic knowledge of computer science in the identification, formulation, and solution of basic problems, including sorting, searching, and mathematical calculations.</li>
+<li>Design algorithms to solve problems and implement them as Python programs</li>
+<li>Demonstrate ability in Python to use variables, perform user input, write conditions, loops, methods, functions, recursion, and utilize Python’s built-in data types.</li>
+<li>Understand the basic concept of time complexity and big O notation</li>
+</ul>
+</section>
+<section id="topics-and-course-schedule" class="level2">
+<h2 class="anchored" data-anchor-id="topics-and-course-schedule">Topics and Course Schedule</h2>
+<p>Weeks 1-8 follow the original Fall 2026 schedule. In weeks 9-12, classes and object-oriented programming moves from week 12 to week 9 (shifting the remaining three topics down by one week) so students learn object-oriented programming before starting the final project.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 8%">
+<col style="width: 91%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Week</th>
+<th style="text-align: left;">Topic</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">Course intro, intro to computing &amp; computer science, intro to Python</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">Simple numerical programs (arithmetic, math namespace)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">Functions &amp; decision making (functions, if/else, conditions)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">Sequences &amp; sequence operations (lists, tuples, strings)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">5</td>
+<td style="text-align: left;">Sequence iteration (for loops, list comprehensions)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Study week: no classes, no labs, no office hours</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">6</td>
+<td style="text-align: left;">General iteration &amp; examples (while loops)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">7</td>
+<td style="text-align: left;">Mutability, other Python data types, examples (sets, dictionaries, 2D lists)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">8</td>
+<td style="text-align: left;">Recursion, self-similar subproblems</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">9</td>
+<td style="text-align: left;">Classes, object-oriented programming</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">10</td>
+<td style="text-align: left;">Modules, files</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">11</td>
+<td style="text-align: left;">Exceptions and assertions, testing, debugging</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">12</td>
+<td style="text-align: left;">Searching, sorting, basic time complexity (selection/insertion sort, Big-O)</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="assessment-weighting-breakdown" class="level2">
+<h2 class="anchored" data-anchor-id="assessment-weighting-breakdown">Assessment Weighting Breakdown</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Evaluation Component</th>
+<th style="text-align: left;">Due Date</th>
+<th style="text-align: right;">Percentage of Final Grade</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Midterm Exam</td>
+<td style="text-align: left;">Week 8</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Lab Submissions</td>
+<td style="text-align: left;">Sunday following lab period</td>
+<td style="text-align: right;">8</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Quizzes</td>
+<td style="text-align: left;">During lab period (weeks 2-9)</td>
+<td style="text-align: right;">7</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Assignment</td>
+<td style="text-align: left;">Week 12</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Final Exam</td>
+<td style="text-align: left;">TBD</td>
+<td style="text-align: right;">40</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"><strong>Total</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;"><strong>100%</strong></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="redesigned-course-assignment" class="level2">
+<h2 class="anchored" data-anchor-id="redesigned-course-assignment">Redesigned Course Assignment</h2>
+<p>As of Fall 2026, CPS 109 has one assignment where students select any problem in their life and implement the programming topics in the course leading up to the midterm to solve it. We moved the assignment to the end of the term so students can have practice using all the course topics together. The assignment would be due after labs end, so the lab time slot has been repurposed for TA-supported project work.</p>
+<section id="assignment-guidelines" class="level3">
+<h3 class="anchored" data-anchor-id="assignment-guidelines">Assignment Guidelines</h3>
+<p>Provide students with guidelines:</p>
+<ul>
+<li>At least one class</li>
+<li>At least one if/else statement</li>
+<li>At least one for loop</li>
+<li>At least one while loop</li>
+<li>At least one function declaration</li>
+<li>At least one recursive case (which may be simple)</li>
+</ul>
+</section>
+<section id="assignment-options" class="level3">
+<h3 class="anchored" data-anchor-id="assignment-options">Assignment Options</h3>
+<p>Students choose a project from the list below or propose their own. Proposed projects must be approved by their TA to ensure they are feasible. The list gives beginners a starting point and frame of reference without limiting their creativity.</p>
+<ul>
+<li>Calculator</li>
+<li>Measurement converter</li>
+<li>Study planner</li>
+<li>Budget tracker</li>
+<li>Quiz game</li>
+<li>Meal planner</li>
+<li>Workout tracker</li>
+</ul>
+</section>
+<section id="written-reflection" class="level3">
+<h3 class="anchored" data-anchor-id="written-reflection">Written Reflection</h3>
+<p>Alongside their code, students submit a brief reflection (4-6 sentences) in two parts.</p>
+<p><strong>Part 1.</strong> Respond to one or more of the following:</p>
+<ul>
+<li>What was the most challenging part of this assignment, and how did you work through it?</li>
+<li>Choose one part of your program that you are either proud of or unsure about. What makes you feel that way?</li>
+<li>What does your program do well, and where could it be better? How can you tell?</li>
+<li>If you started this assignment over, what would you do differently, and why?</li>
+</ul>
+<p><strong>Part 2.</strong> Respond to one or more of the following:</p>
+<ul>
+<li>Based on your experience, what do you think about using GenAI on an assignment like this one?</li>
+<li>What was your experience with GenAI in this assignment? This includes not using it.</li>
+<li>A student taking CPS 109 next term asks whether they should use GenAI on this assignment. What would you tell them, based on your own experience?</li>
+</ul>
+</section>
+</section>
+<section id="genai-policy-change" class="level2">
+<h2 class="anchored" data-anchor-id="genai-policy-change">GenAI Policy Change</h2>
+<p>In line with my <span><a href="./genai.html">GenAI Strategy</a></span>, this redesign replaces the original syllabus’s prohibition on GenAI used in coursework with open use and disclosure.</p>
+</section>
 </div>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
-<script>
-  pdfjsLib.GlobalWorkerOptions.workerSrc =
-    "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
-
-  document.querySelectorAll(".pdf-viewer").forEach(async (viewer) => {
-    const url = viewer.dataset.pdf;
-    const canvas = viewer.querySelector(".pdf-canvas");
-    const ctx = canvas.getContext("2d");
-    const prevBtn = viewer.querySelector(".pdf-prev");
-    const nextBtn = viewer.querySelector(".pdf-next");
-    const pageInfo = viewer.querySelector(".pdf-page-info");
-
-    const pdf = await pdfjsLib.getDocument(url).promise;
-    let pageNum = 1;
-
-    async function renderPage(num) {
-      const page = await pdf.getPage(num);
-      const scale = 2;
-      const viewport = page.getViewport({ scale });
-      canvas.width = viewport.width;
-      canvas.height = viewport.height;
-      await page.render({ canvasContext: ctx, viewport }).promise;
-      pageInfo.textContent = `${num} / ${pdf.numPages}`;
-      prevBtn.disabled = num <= 1;
-      nextBtn.disabled = num >= pdf.numPages;
-    }
-
-    prevBtn.addEventListener("click", () => {
-      if (pageNum > 1) renderPage(--pageNum);
-    });
-    nextBtn.addEventListener("click", () => {
-      if (pageNum < pdf.numPages) renderPage(++pageNum);
-    });
-
-    renderPage(pageNum);
-  });
-</script>
-<p><a href="slides/CPS109-Modification.pdf">Download redesign proposal (PDF)</a></p>
+</details>
 
 
 

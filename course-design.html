@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Emily Atyeo | Teaching Dossier</title>
+<title>Data Visualization (Course Design) | Emily Atyeo</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -126,7 +126,7 @@ ul.task-list li input[type="checkbox"] {
 <span class="menu-text">References</span></a>
   </li>  
   <li class="nav-item">
-    <a class="nav-link" href="./full-dossier.pdf"> <i class="bi bi-filetype-pdf" role="img" aria-label="Download full dossier (PDF)">
+    <a class="nav-link" href="./full-dossier.pdf" target="_blank"> <i class="bi bi-filetype-pdf" role="img" aria-label="Open full dossier (PDF, opens in new tab)">
 </i> 
 <span class="menu-text">PDF</span></a>
   </li>  
@@ -164,11 +164,165 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="resources" class="level2">
-<h2 class="anchored" data-anchor-id="resources">Resources</h2>
-
-
+<p>I designed this data visualization course. It is built from my teaching philosophy and my research. It operationalizes my <span><a href="./genai.html">GenAI strategy</a></span>.</p>
+<details class="course-details">
+<summary>Full course design</summary>
+<div class="course-details-body">
+<!-- Shared by the dropdown on course-design.qmd and Appendix A of full-dossier.qmd: edit here, both update. -->
+<section id="course-description" class="level2">
+<h2 class="anchored" data-anchor-id="course-description">Course Description</h2>
+<p>Students in this undergraduate course learn to design, build, and critique visualizations of data. They study how readers perceive visualizations, how designers choose encodings, colour, and interaction, and how designers mislead or move readers emotionally.</p>
 </section>
+<section id="course-learning-outcomes" class="level2">
+<h2 class="anchored" data-anchor-id="course-learning-outcomes">Course Learning Outcomes</h2>
+<p>At the end of the course, a successful student will be able to:</p>
+<ul>
+<li>Document a dataset’s origin and collection process.</li>
+<li>Design and build static and interactive visualizations, choosing encodings, colour, and interaction to suit the data, reader and purpose.</li>
+<li>Analyze how a visualization can mislead or emotionally move its readers.</li>
+<li>Critique and evaluate visualizations, their own and others’.</li>
+</ul>
+</section>
+<section id="topics-and-course-schedule" class="level2">
+<h2 class="anchored" data-anchor-id="topics-and-course-schedule">Topics and Course Schedule</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Week</th>
+<th style="text-align: left;">Topic</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">Course intro, data types &amp; reader tasks (data abstraction, task abstraction)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">Data provenance (reading datasets, data biographies)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">Marks, channels &amp; graphical perception (position, length, angle, area)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">Colour (sequential, diverging &amp; categorical scales, rainbow scales, colour vision deficiency)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">5</td>
+<td style="text-align: left;">Interaction (selection, filtering, brushing &amp; linking, multiple views)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;"></td>
+<td style="text-align: left;">Study week: no classes, no labs, no office hours</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">6</td>
+<td style="text-align: left;">Deception (<span><a href="./teaching.html#should-you-truncate-the-y-axis">axis truncation</a></span>, cherry-picking, misleading captions)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">7</td>
+<td style="text-align: left;">Uncertainty (error bars, missing data)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">8</td>
+<td style="text-align: left;">Affect (affective objectives, anthropographics, affective colour)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">9</td>
+<td style="text-align: left;">Narrative visualization (author-driven &amp; reader-driven stories, annotation)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">10</td>
+<td style="text-align: left;">Audience (visualization literacy, accessibility, user studies)</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">11</td>
+<td style="text-align: left;">Iterative design (peer feedback on Assignment 3)</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">12</td>
+<td style="text-align: left;">Visualizing personal data (personal informatics, dashboards, reflection, affect)</td>
+</tr>
+</tbody>
+</table>
+<p>Optional Textbook (weeks 1, 3, 4, 5): Munzner, T. (2014). <em>Visualization analysis and design</em>. CRC Press. Weeks 2 and 6 to 12 supplemented by research papers.</p>
+</section>
+<section id="assessment-weighting-breakdown" class="level2">
+<h2 class="anchored" data-anchor-id="assessment-weighting-breakdown">Assessment Weighting Breakdown</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th style="text-align: left;">Evaluation Component</th>
+<th style="text-align: left;">Due Date</th>
+<th style="text-align: right;">Percentage of Final Grade</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Assignment 1</td>
+<td style="text-align: left;">Week 4</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Midterm Exam</td>
+<td style="text-align: left;">Week 6</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Assignment 2</td>
+<td style="text-align: left;">Week 8</td>
+<td style="text-align: right;">15</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Assignment 3</td>
+<td style="text-align: left;">Week 12</td>
+<td style="text-align: right;">30</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Lab submissions</td>
+<td style="text-align: left;">Sunday following lab period</td>
+<td style="text-align: right;">10</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Final Exam</td>
+<td style="text-align: left;">TBD</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;"><strong>Total</strong></td>
+<td style="text-align: left;"></td>
+<td style="text-align: right;"><strong>100%</strong></td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="assessment-design-final-project---assignment-3" class="level2">
+<h2 class="anchored" data-anchor-id="assessment-design-final-project---assignment-3">Assessment Design (Final Project - Assignment 3)</h2>
+<p>Students choose a public dataset and build an interactive visualization for a specific audience and purpose they name.</p>
+<section id="why-is-this-assignment-structured-this-way" class="level3">
+<h3 class="anchored" data-anchor-id="why-is-this-assignment-structured-this-way">Why is this assignment structured this way?</h3>
+<p>Effective design choices are made with audience consideration, so making students name an audience forces them to think about how their design choices will impact readers. The intent is that students feel as though they have a stake in the work because they selected the dataset and the audience they are designing and building for.</p>
+</section>
+<section id="written-justification" class="level3">
+<h3 class="anchored" data-anchor-id="written-justification">Written Justification</h3>
+<p>Alongside their visualization, students submit a brief written justification (6-8 sentences) explaining:</p>
+<ul>
+<li>Why this topic matters to them and why they selected this audience.</li>
+<li>Their design choices and how they serve that audience.</li>
+</ul>
+<p>GenAI disclosure must be included (if applicable). This encompasses use in the coding process, writing, and idea generation.</p>
+</section>
+</section>
+<section id="genai-policy" class="level2">
+<h2 class="anchored" data-anchor-id="genai-policy">GenAI Policy</h2>
+<p>In line with my <span><a href="./genai.html">GenAI Strategy</a></span>, this course design allows for open use and disclosure of GenAI.</p>
+</section>
+</div>
+</details>
+
+
 
 </main> <!-- /main -->
 <script id="quarto-html-after-body" type="application/javascript">
