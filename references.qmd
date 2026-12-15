@@ -8,13 +8,21 @@ link-external-newwindow: true
 
 Atyeo, E., Rezaiefar, R., Ramaswamy, M., & Raman, P. (2027, April 14–18). *Designing visual feedback for evaluative judgement: Interpretive compromises in professions education* [Poster presentation]. American Educational Research Association Annual Meeting, Toronto, ON, Canada.
 
-Canevello, A., & Crocker, J. (2010). Creating good relationships: Responsiveness, relationship quality, and interpersonal goals. *Journal of Personality and Social Psychology, 99*(1), 78–106. <https://doi.org/10.1037/a0018186>
-
 Carless, D., & Boud, D. (2018). The development of student feedback literacy: Enabling uptake of feedback. *Assessment & Evaluation in Higher Education, 43*(8), 1315–1325. <https://doi.org/10.1080/02602938.2018.1463354>
 
 Carless, D., & Winstone, N. (2023). Teacher feedback literacy and its interplay with student feedback literacy. *Teaching in Higher Education, 28*(1), 150–163. <https://doi.org/10.1080/13562517.2020.1782372>
 
+Kennedy, H., & Hill, R. L. (2018). The feeling of numbers: Emotions in everyday engagements with data and their visualisation. *Sociology, 52*(4), 830–848. <https://doi.org/10.1177/0038038516674675>
+
+Loerakker, M. B., Niess, J., Bentvelzen, M., & Woźniak, P. W. (2023). Designing data visualisations for self-compassion in personal informatics. *Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies, 7*(4), 1–22. <https://doi.org/10.1145/3631448>
+
+Mayer, R. E. (2001). *Multimedia learning*. Cambridge University Press. <https://doi.org/10.1017/CBO9781139164603>
+
 Merolla, A. J., Neubauer, A. B., & Otmar, C. D. (2024). Responsiveness, social connection, hope, and life satisfaction in everyday social interaction: An experience sampling study. *Journal of Happiness Studies, 25*(1–2), Article 7. <https://doi.org/10.1007/s10902-024-00710-5>
+
+Mikulincer, M., Shaver, P. R., Gillath, O., & Nitzberg, R. A. (2005). Attachment, caregiving, and altruism: Boosting attachment security increases compassion and helping. *Journal of Personality and Social Psychology, 89*(5), 817–839. <https://doi.org/10.1037/0022-3514.89.5.817>
+
+Munzner, T. (2014). *Visualization analysis and design*. CRC Press.
 
 Reis, H. T., & Shaver, P. (1988). Intimacy as an interpersonal process. In S. Duck (Ed.), *Handbook of personal relationships: Theory, research, and interventions* (pp. 367–389). Wiley.
 

@@ -1,0 +1,93 @@
+<!-- Shared by the dropdown on course-redesign.qmd and Appendix B of full-dossier.qmd: edit here, both update. -->
+
+## Course Description (unchanged)
+
+An introductory programming course designed to introduce fundamental Computer Science concepts such as abstraction, modeling, and algorithm design. Emphasis is placed on producing correct software.
+
+## Course Learning Outcomes (unchanged)
+
+At the end of the course, a successful student will be able to:
+
+- Understand, interpret, articulate, and apply a basic knowledge of computer science in the identification, formulation, and solution of basic problems, including sorting, searching, and mathematical calculations.
+- Design algorithms to solve problems and implement them as Python programs
+- Demonstrate ability in Python to use variables, perform user input, write conditions, loops, methods, functions, recursion, and utilize Python’s built-in data types.
+- Understand the basic concept of time complexity and big O notation
+
+## Topics and Course Schedule
+
+Weeks 1-8 follow the original Fall 2026 schedule. In weeks 9-12, classes and object-oriented programming moves from week 12 to week 9 (shifting the remaining three topics down by one week) so students learn object-oriented programming before starting the final project.
+
+| Week | Topic |
+|:-----|:------------------------------------------------------------|
+| 1 | Course intro, intro to computing & computer science, intro to Python |
+| 2 | Simple numerical programs (arithmetic, math namespace) |
+| 3 | Functions & decision making (functions, if/else, conditions) |
+| 4 | Sequences & sequence operations (lists, tuples, strings) |
+| 5 | Sequence iteration (for loops, list comprehensions) |
+|  | Study week: no classes, no labs, no office hours |
+| 6 | General iteration & examples (while loops) |
+| 7 | Mutability, other Python data types, examples (sets, dictionaries, 2D lists) |
+| 8 | Recursion, self-similar subproblems |
+| 9 | Classes, object-oriented programming |
+| 10 | Modules, files |
+| 11 | Exceptions and assertions, testing, debugging |
+| 12 | Searching, sorting, basic time complexity (selection/insertion sort, Big-O) |
+
+## Assessment Weighting Breakdown
+
+| Evaluation Component | Due Date | Percentage of Final Grade |
+|:---|:---|---:|
+| Midterm Exam | Week 8 | 30 |
+| Lab Submissions | Sunday following lab period | 8 |
+| Quizzes | During lab period (weeks 2-9) | 7 |
+| Assignment | Week 12 | 15 |
+| Final Exam | TBD | 40 |
+| **Total** | | **100%** |
+
+## Redesigned Course Assignment
+
+As of Fall 2026, CPS 109 has one assignment where students select any problem in their life and implement the programming topics in the course leading up to the midterm to solve it. We moved the assignment to the end of the term so students can have practice using all the course topics together. The assignment would be due after labs end, so the lab time slot has been repurposed for TA-supported project work.
+
+### Assignment Guidelines
+
+Provide students with guidelines:
+
+- At least one class
+- At least one if/else statement
+- At least one for loop
+- At least one while loop
+- At least one function declaration
+- At least one recursive case (which may be simple)
+
+### Assignment Options
+
+Students choose a project from the list below or propose their own. Proposed projects must be approved by their TA to ensure they are feasible. The list gives beginners a starting point and frame of reference without limiting their creativity.
+
+- Calculator
+- Measurement converter
+- Study planner
+- Budget tracker
+- Quiz game
+- Meal planner
+- Workout tracker
+
+### Written Reflection
+
+Alongside their code, students submit a brief reflection (4-6 sentences) in two parts.
+
+**Part 1.** Respond to one or more of the following:
+
+- What was the most challenging part of this assignment, and how did you work through it?
+- Choose one part of your program that you are either proud of or unsure about. What makes you feel that way?
+- What does your program do well, and where could it be better? How can you tell?
+- If you started this assignment over, what would you do differently, and why?
+
+**Part 2.** Respond to one or more of the following:
+
+- Based on your experience, what do you think about using GenAI on an assignment like this one?
+- What was your experience with GenAI in this assignment? This includes not using it.
+- A student taking CPS 109 next term asks whether they should use GenAI on this assignment. What would you tell them, based on your own experience?
+
+## GenAI Policy Change
+
+In line with my [[GenAI Strategy](genai.qmd)]{.content-visible when-format="html"}[[GenAI Strategy](#generative-ai-strategy)]{.content-visible when-format="pdf"}, this redesign replaces the original syllabus’s prohibition on GenAI used in coursework with open use and disclosure.

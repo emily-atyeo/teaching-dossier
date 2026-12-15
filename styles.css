@@ -215,6 +215,64 @@ img.constellation-fig,
   box-shadow: 0 8px 24px rgba(42, 34, 56, 0.12);
 }
 
+/* Dropdown holding a full course design, below its short introduction */
+.course-details {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.course-details > summary {
+  padding: 0.85rem 1.25rem;
+  background-color: var(--surface);
+  border-radius: 5px;
+  color: var(--primary);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.course-details > summary:hover {
+  color: var(--text);
+}
+
+.course-details > summary:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.course-details[open] > summary {
+  border-radius: 5px 5px 0 0;
+}
+
+.course-details-body {
+  padding: 1.5rem 1.25rem 0.5rem;
+}
+
+/* Inside the dropdown, headings sit a step below the page's own */
+.course-details-body h2 {
+  margin-top: 2.25rem;
+  font-size: 1.6rem;
+}
+
+.course-details-body > section:first-of-type > h2 {
+  margin-top: 0;
+}
+
+.course-details-body h3 {
+  font-size: 1.3rem;
+}
+
+.course-details-body table {
+  margin-top: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+/* Lux pads table cells by 1.5rem, which makes a 12-week schedule very tall */
+.course-details-body .table > :not(caption) > * > * {
+  padding: 0.5rem 0.75rem;
+}
+
 /* Homepage table of contents */
 .dossier-toc ol {
   font-size: 1.15rem;
@@ -246,14 +304,14 @@ img.constellation-fig,
    At 1100px and wider it sits beside the list in a two-column grid inside
    the normal content column (from 1100px the column is at its full
    ~800px, so the list keeps ~365px and its longest entry doesn't wrap).
-   Narrower, it sits centred under the list at about 340px.
-   Interactivity depends on the input, not the width: where the device
-   can hover, hovering or focusing highlights a star and stars are links;
-   on touch screens, tapping a star highlights it without navigating and
-   tapping elsewhere clears it (see the script in index.qmd). */
+   It is wider than its column and runs past it on the right, into the
+   page margin, so the list keeps its width.
+   Narrower, it sits centred under the list at up to 448px; on phones it
+   reaches 1rem into the page margins on each side.
+   Hovering or focusing a list link, or hovering a star, highlights the
+   star; on touch screens a first tap does (see the script in index.qmd). */
 .toc-constellation-wrap {
-  max-width: 340px;
-  margin: 1rem auto 0;
+  margin: 1rem max(-1rem, (100% - 448px) / 2) 0;
 }
 
 /* Narrow screens: the homepage is one centred column. The title is
@@ -269,11 +327,6 @@ img.constellation-fig,
     max-width: 100%;
     margin-inline: auto;
   }
-
-  /* The drawing is scaled to 340/400 here; keep the lines at 1px */
-  .toc-constellation-lines line {
-    stroke-width: 1.18;
-  }
 }
 
 @media (min-width: 1100px) {
@@ -285,52 +338,48 @@ img.constellation-fig,
   }
 
   .toc-constellation-wrap {
-    max-width: none;
-    margin: 0;
+    width: 512px;
+    /* Matches the list's bottom margin, so the two are centred on each other */
+    margin: 0 0 1rem;
   }
 }
 
+/* The lilacs are --primary made translucent: 32% for the
+   lines, 70% for a highlighted page's lines. */
 .toc-constellation {
+  --lilac: rgba(107, 79, 160, 0.32);
+  --lilac-deep: rgba(107, 79, 160, 0.7);
   display: block;
   width: 100%;
   height: auto;
   overflow: visible;
 }
 
-/* Hairline lines in the border colour, always visible. A highlighted
-   page's own lines turn the primary purple. */
 .toc-constellation-lines {
   pointer-events: none;
 }
 
+/* In sketch units, so it scales with the drawing: about an eighth of a
+   large star's width (46, tip to tip), as in Figure 1 on the Research
+   page */
 .toc-constellation-lines line {
-  stroke: var(--border);
-  stroke-width: 1;
+  stroke: var(--lilac);
+  stroke-width: 5.5;
   stroke-linecap: round;
 }
 
 .toc-constellation-lines line.is-lit {
-  stroke: var(--primary);
+  stroke: var(--lilac-deep);
 }
 
 .toc-constellation .star {
   fill: var(--primary);
 }
 
-/* Scales around the star's centre; the star and glow are symmetric,
-   so the centre of their bounding box is the star's point of origin.
-   The stars stay fully opaque so lines never show through them. */
-.toc-constellation .star-body,
-.toc-constellation .star-twinkle {
-  transform-box: fill-box;
-  transform-origin: center;
-}
-
-/* Hover glow: a soft, light purple haze, so the star seems to brighten */
-.toc-constellation .star-glow {
-  fill: var(--primary);
-  filter: url(#star-blur);
-  opacity: 0;
+/* A copy of the star in the page background, behind it, so the lines
+   don't show through when the twinkle fades the star */
+.toc-constellation .star-back {
+  fill: var(--background);
 }
 
 /* Invisible target so the small stars are easy to point at */
@@ -338,10 +387,17 @@ img.constellation-fig,
   fill: transparent;
 }
 
-.toc-constellation text {
+/* Plain text in the link purple. The thin outline in the page background,
+   painted behind the letters, keeps a line from cutting through them.
+   In sketch units: about 16px beside the list, 12px on phones */
+.toc-constellation .star-label {
   font-family: var(--font-body);
-  font-size: 13px;
-  fill: var(--text);
+  font-size: 20px;
+  fill: var(--primary);
+  stroke: var(--background);
+  stroke-width: 4;
+  stroke-linejoin: round;
+  paint-order: stroke;
   opacity: 0;
   pointer-events: none;
 }
@@ -359,22 +415,11 @@ img.constellation-fig,
   outline: none;
 }
 
-/* On touch screens a star is tapped to highlight it, not followed */
-@media (hover: none) {
-  .toc-constellation a {
-    cursor: default;
-  }
-}
-
 .toc-constellation .is-active .star-body {
-  transform: scale(1.2);
+  transform: scale(1.15);
 }
 
-.toc-constellation .is-active .star-glow {
-  opacity: 0.35;
-}
-
-.toc-constellation .is-active text {
+.toc-constellation .is-active .star-label {
   opacity: 1;
 }
 
@@ -383,40 +428,43 @@ img.constellation-fig,
 }
 
 /* Motion only when the visitor hasn't asked for less: the lines drawing
-   in once on load, a slow, out-of-sync twinkle (a slight swell in size)
-   and eased hover changes. With reduced motion the lines are simply
-   there, the stars sit still and hover changes are instant. */
+   in once on load, then a slow, out-of-sync twinkle, and a soft
+   springy hover. With reduced motion the finished figure is simply there,
+   the stars sit still and hover changes are instant. */
 @media (prefers-reduced-motion: no-preference) {
-  /* The twinkle is a slight swell in size, not a fade */
-  .toc-constellation .star-twinkle {
-    animation: star-twinkle var(--tw, 6s) ease-in-out var(--td, 0s) infinite;
+  .toc-constellation .star {
+    animation: star-twinkle var(--tw, 4s) ease-in-out var(--td, 0s) infinite;
   }
 
-  /* Steady while highlighted */
-  .toc-constellation .is-active .star-twinkle {
+  /* Steady at full strength while highlighted */
+  .toc-constellation .is-active .star {
     animation: none;
   }
 
-  .toc-constellation .star-body,
-  .toc-constellation .star-glow,
-  .toc-constellation text {
-    transition: transform 0.4s ease, opacity 0.4s ease;
+  .toc-constellation .star-body {
+    transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  .toc-constellation .star-label {
+    transition: opacity 0.2s ease;
   }
 
   .toc-constellation-lines line {
-    transition: stroke 0.4s ease;
-    /* pathLength="1" (set by the script) makes one dash the whole line */
-    stroke-dasharray: 1;
-    animation: line-draw 0.6s ease-out var(--ld, 0s) both;
+    transition: stroke 0.25s ease;
+    /* pathLength="1" makes one dash the whole line */
+    stroke-dasharray: 1 2;
+    animation: line-draw 0.3s cubic-bezier(0.25, 0.25, 0.6, 1) var(--ld, 0s) both;
   }
 }
 
+/* Hidden until it starts, so its rounded end doesn't show as a dot */
 @keyframes line-draw {
-  from { stroke-dashoffset: 1; }
-  to   { stroke-dashoffset: 0; }
+  0%   { stroke-dashoffset: 1; opacity: 0; }
+  1%   { opacity: 1; }
+  100% { stroke-dashoffset: 0; opacity: 1; }
 }
 
 @keyframes star-twinkle {
-  0%, 100% { transform: scale(1); }
-  50%      { transform: scale(1.08); }
+  0%, 100% { opacity: 1; }
+  50%      { opacity: 0.75; }
 }

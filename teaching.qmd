@@ -5,7 +5,7 @@ pagetitle: "Sample Lessons | Emily Atyeo"
 
 ## Should You Truncate the Y-Axis?
 
-*Taught in CP9101 (Methods of Instruction) · Pedagogical focus: Cognitive Theory of Multimedia Learning (CTML)*
+> Taught in CP9101 (Methods of Instruction) · Pedagogical focus: Cognitive Theory of Multimedia Learning (CTML; Mayer, 2001)
 
 The lesson abides by the principles from CTML, except for one intentional violation in which a visualization is described verbally with no accompanying image. This was meant to demonstrate the importance of images for student learning and understanding of data visualization.
 
@@ -21,12 +21,12 @@ The lesson abides by the principles from CTML, except for one intentional violat
 :::
 
 ::: {.content-visible when-format="pdf"}
-*Slides included in the Appendix, and available interactively on the [online dossier](https://emily-atyeo.github.io/teaching-dossier/teaching.html).*
+*Slides included in `\hyperref[app:yaxis]{Appendix C}`{=latex}, and available interactively on the [online dossier](https://emily-atyeo.github.io/teaching-dossier/teaching.html).*
 :::
 
 ## LLM Tool Calling
 
-*Co-taught in CP9101 (Methods of Instruction) · Pedagogical focus: active learning techniques for large lectures*
+> Co-taught in CP9101 (Methods of Instruction) · Pedagogical focus: active learning techniques for large lectures
 
 The lesson uses a local news story about an AI agent incident as a narrative example, alongside think-pair-share with finger voting, a tool calling simulator, and an exit question to check for learning. The story was meant to demonstrate why students should care about tool calling and to connect it to a life they know.
 
@@ -41,5 +41,5 @@ The lesson uses a local news story about an AI agent incident as a narrative exa
 :::
 
 ::: {.content-visible when-format="pdf"}
-*Slides included in the Appendix, and available interactively on the [online dossier](https://emily-atyeo.github.io/teaching-dossier/teaching.html).*
+*Slides included in `\hyperref[app:llm]{Appendix C}`{=latex}, and available interactively on the [online dossier](https://emily-atyeo.github.io/teaching-dossier/teaching.html).*
 :::

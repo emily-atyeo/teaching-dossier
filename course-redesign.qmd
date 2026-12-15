@@ -3,12 +3,28 @@ title: "Computer Science I - CPS 109 (Course Redesign)"
 pagetitle: "Computer Science I (Course Redesign) | Emily Atyeo"
 ---
 
-Worked with a colleague to redesign elements of TMU’s CPS109 (Computer Science I) course.
+I worked with a colleague to redesign elements of an introductory programming course, Computer Science I (CPS109). The course description, learning outcomes, and first eight weeks of content remain unchanged. Our redesign focuses on four changes:
+
+- **Content sequence:** moving classes and object-oriented programming from week 12 up to week 9 so students can apply object-oriented programming in their final project.
+- **Course weighting:** increasing the course assignment from 10% to 15% (adjusting the midterm from 35% to 30%, quizzes from 8% to 7%, and the final exam from 39% to 40%).
+- **Course assignment:** moving the programming assignment from before the midterm to weeks 9-12, repurposing open post-week 8 lab slots for TA-supported project work, and adding structured guidelines, starter topics, and a brief written reflection.
+- **GenAI policy:** replacing the original syllabus’s prohibition on GenAI used in coursework with open use and disclosure, aligned with my [[GenAI strategy](genai.qmd)]{.content-visible when-format="html"}[[GenAI strategy](#generative-ai-strategy)]{.content-visible when-format="pdf"}.
 
 ::: {.content-visible when-format="html"}
-{{< slides "slides/CPS109-Modification.pdf" title="CPS 109 course redesign proposal" unit="page" portrait=true download="Download redesign proposal (PDF)" >}}
+```{=html}
+<details class="course-details">
+<summary>Full course redesign</summary>
+```
+
+::: {.course-details-body}
+{{< include _course-redesign-full.qmd >}}
+:::
+
+```{=html}
+</details>
+```
 :::
 
 ::: {.content-visible when-format="pdf"}
-*The full course redesign proposal is included in Appendix B.*
+*The full course redesign is included in [Appendix B](#app-course-redesign).*
 :::

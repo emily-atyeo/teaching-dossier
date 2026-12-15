@@ -42,7 +42,8 @@ website:
       - icon: filetype-pdf
         text: "PDF"
         href: full-dossier.qmd
-        aria-label: Download full dossier (PDF)
+        target: _blank
+        aria-label: "Open full dossier (PDF, opens in new tab)"
   page-footer:
     border: true
     background: "#F6F3FA"

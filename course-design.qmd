@@ -3,4 +3,23 @@ title: "Data Visualization (Course Design)"
 pagetitle: "Data Visualization (Course Design) | Emily Atyeo"
 ---
 
-## Resources
+I designed this data visualization course. It is built from my teaching philosophy and my research. It operationalizes my [[GenAI strategy](genai.qmd)]{.content-visible when-format="html"}[[GenAI strategy](#generative-ai-strategy)]{.content-visible when-format="pdf"}.
+
+::: {.content-visible when-format="html"}
+```{=html}
+<details class="course-details">
+<summary>Full course design</summary>
+```
+
+::: {.course-details-body}
+{{< include _course-design-full.qmd >}}
+:::
+
+```{=html}
+</details>
+```
+:::
+
+::: {.content-visible when-format="pdf"}
+*The full course design is included in [Appendix A](#app-course-design).*
+:::

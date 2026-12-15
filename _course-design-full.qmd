@@ -1,0 +1,67 @@
+<!-- Shared by the dropdown on course-design.qmd and Appendix A of full-dossier.qmd: edit here, both update. -->
+
+## Course Description
+
+Students in this undergraduate course learn to design, build, and critique visualizations of data. They study how readers perceive visualizations, how designers choose encodings, colour, and interaction, and how designers mislead or move readers emotionally.
+
+## Course Learning Outcomes
+
+At the end of the course, a successful student will be able to:
+
+- Document a dataset’s origin and collection process.
+- Design and build static and interactive visualizations, choosing encodings, colour, and interaction to suit the data, reader and purpose.
+- Analyze how a visualization can mislead or emotionally move its readers.
+- Critique and evaluate visualizations, their own and others’.
+
+## Topics and Course Schedule
+
+| Week | Topic |
+|:-----|:------------------------------------------------------------|
+| 1 | Course intro, data types & reader tasks (data abstraction, task abstraction) |
+| 2 | Data provenance (reading datasets, data biographies) |
+| 3 | Marks, channels & graphical perception (position, length, angle, area) |
+| 4 | Colour (sequential, diverging & categorical scales, rainbow scales, colour vision deficiency) |
+| 5 | Interaction (selection, filtering, brushing & linking, multiple views) |
+|  | Study week: no classes, no labs, no office hours |
+| 6 | Deception ([[axis truncation](teaching.qmd#should-you-truncate-the-y-axis)]{.content-visible when-format="html"}[[axis truncation](#should-you-truncate-the-y-axis)]{.content-visible when-format="pdf"}, cherry-picking, misleading captions) |
+| 7 | Uncertainty (error bars, missing data) |
+| 8 | Affect (affective objectives, anthropographics, affective colour) |
+| 9 | Narrative visualization (author-driven & reader-driven stories, annotation) |
+| 10 | Audience (visualization literacy, accessibility, user studies) |
+| 11 | Iterative design (peer feedback on Assignment 3) |
+| 12 | Visualizing personal data (personal informatics, dashboards, reflection, affect) |
+
+Optional Textbook (weeks 1, 3, 4, 5): Munzner, T. (2014). *Visualization analysis and design*. CRC Press. Weeks 2 and 6 to 12 supplemented by research papers.
+
+## Assessment Weighting Breakdown
+
+| Evaluation Component | Due Date | Percentage of Final Grade |
+|:---|:---|---:|
+| Assignment 1 | Week 4 | 10 |
+| Midterm Exam | Week 6 | 15 |
+| Assignment 2 | Week 8 | 15 |
+| Assignment 3 | Week 12 | 30 |
+| Lab submissions | Sunday following lab period | 10 |
+| Final Exam | TBD | 20 |
+| **Total** | | **100%** |
+
+## Assessment Design (Final Project - Assignment 3)
+
+Students choose a public dataset and build an interactive visualization for a specific audience and purpose they name.
+
+### Why is this assignment structured this way?
+
+Effective design choices are made with audience consideration, so making students name an audience forces them to think about how their design choices will impact readers. The intent is that students feel as though they have a stake in the work because they selected the dataset and the audience they are designing and building for.
+
+### Written Justification
+
+Alongside their visualization, students submit a brief written justification (6-8 sentences) explaining:
+
+- Why this topic matters to them and why they selected this audience.
+- Their design choices and how they serve that audience.
+
+GenAI disclosure must be included (if applicable). This encompasses use in the coding process, writing, and idea generation.
+
+## GenAI Policy
+
+In line with my [[GenAI Strategy](genai.qmd)]{.content-visible when-format="html"}[[GenAI Strategy](#generative-ai-strategy)]{.content-visible when-format="pdf"}, this course design allows for open use and disclosure of GenAI.
