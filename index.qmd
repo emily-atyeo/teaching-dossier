@@ -35,7 +35,7 @@ body-classes: home
   <defs>
     <!-- Four-pointed star with sharp tips and deeply curved sides, after
          the stars in Figure 1 on the Research page; radius 10 -->
-    <path id="star" d="M0,-10 Q1.6,-1.6 10,0 Q1.6,1.6 0,10 Q-1.6,1.6 -10,0 Q-1.6,-1.6 0,-10Z" />
+    <path id="star" d="M0,-10 Q2.8,-2.8 10,0 Q2.8,2.8 0,10 Q-2.8,2.8 -10,0 Q-2.8,-2.8 0,-10Z" />
   </defs>
 
   <g class="toc-constellation-lines">
