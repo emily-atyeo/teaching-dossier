@@ -74,7 +74,7 @@
     "href": "philosophy.html#looking-ahead",
     "title": "Teaching Philosophy",
     "section": "Looking Ahead",
-    "text": "Looking Ahead\nI am prepared to teach introductory programming, human-computer interaction, and data visualization, for which I have designed a course. What I want to keep learning is how to know and connect with my students in large lectures when there are many of them.\nMy life has led me to see the immense importance of forming judgements in a self compassionate way, particularly so in situations of learning and uncertainty. Computer science education is no different. I cannot predict the future of this field. I want my students to have agency in it anyway."
+    "text": "Looking Ahead\nI am prepared to teach introductory programming, human-computer interaction, and data visualization, for which I have designed a course. What I want to keep learning is how to know and connect with my students in large lectures when there are many of them.\nMy life has led me to see the immense importance of forming judgements in a self-compassionate way, particularly so in situations of learning and uncertainty. Computer science education is no different. I cannot predict the future of this field. I want my students to have agency in it anyway."
   },
   {
     "objectID": "genai.html",
@@ -151,7 +151,7 @@
     "href": "course-design.html#course-learning-outcomes",
     "title": "Data Visualization (Course Design)",
     "section": "Course Learning Outcomes",
-    "text": "Course Learning Outcomes\nAt the end of the course, a successful student will be able to:\n\nDocument a dataset’s origin and collection process.\nDesign and build static and interactive visualizations, choosing encodings, colour, and interaction to suit the data, reader and purpose.\nAnalyze how a visualization can mislead or emotionally move its readers.\nCritique and evaluate visualizations, their own and others’."
+    "text": "Course Learning Outcomes\nAt the end of the course, a successful student will be able to:\n\nDocument a dataset’s origin and collection process.\nDesign and build static and interactive visualizations, choosing encodings, colour, and interaction to suit the data, reader, and purpose.\nAnalyze how a visualization can mislead or emotionally move its readers.\nCritique and evaluate visualizations, their own and others’."
   },
   {
     "objectID": "course-design.html#topics-and-course-schedule",
