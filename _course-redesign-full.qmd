@@ -15,7 +15,7 @@ At the end of the course, a successful student will be able to:
 
 ## Topics and Course Schedule
 
-Weeks 1-8 follow the original Fall 2026 schedule. In weeks 9-12, classes and object-oriented programming moves from week 12 to week 9 (shifting the remaining three topics down by one week) so students learn object-oriented programming before starting the final project.
+Weeks 1-8 follow the original Fall 2026 schedule. In weeks 9-12, classes and object-oriented programming move from week 12 to week 9 (shifting the remaining three topics down by one week) so students learn object-oriented programming before starting the final project.
 
 | Week | Topic |
 |:-----|:------------------------------------------------------------|
