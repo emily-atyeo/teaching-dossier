@@ -21,7 +21,7 @@ The lesson abides by the principles from CTML, except for one intentional violat
 :::
 
 ::: {.content-visible when-format="pdf"}
-*Slides included in `\hyperref[app:yaxis]{Appendix C}`{=latex}, and available interactively on the [online dossier](https://emily-atyeo.github.io/teaching-dossier/teaching.html).*
+*Slides included in `\hyperref[app:yaxis]{Appendix C}`{=latex}.*
 :::
 
 ## LLM Tool Calling
@@ -41,5 +41,5 @@ The lesson uses a local news story about an AI agent incident as a narrative exa
 :::
 
 ::: {.content-visible when-format="pdf"}
-*Slides included in `\hyperref[app:llm]{Appendix C}`{=latex}, and available interactively on the [online dossier](https://emily-atyeo.github.io/teaching-dossier/teaching.html).*
+*Slides included in `\hyperref[app:llm]{Appendix C}`{=latex}.*
 :::
