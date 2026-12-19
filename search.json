@@ -86,49 +86,49 @@
   {
     "objectID": "course-redesign.html",
     "href": "course-redesign.html",
-    "title": "Computer Science I - CPS109 (Course Redesign)",
+    "title": "Computer Science I (Course Redesign)",
     "section": "",
     "text": "I worked with a colleague to redesign elements of an introductory programming course, Computer Science I (CPS109). The course description, learning outcomes, and first eight weeks of content remain unchanged. Our redesign focuses on four changes:"
   },
   {
     "objectID": "course-redesign.html#course-description-unchanged",
     "href": "course-redesign.html#course-description-unchanged",
-    "title": "Computer Science I - CPS109 (Course Redesign)",
+    "title": "Computer Science I (Course Redesign)",
     "section": "Course Description (unchanged)",
     "text": "Course Description (unchanged)\nAn introductory programming course designed to introduce fundamental Computer Science concepts such as abstraction, modeling, and algorithm design. Emphasis is placed on producing correct software."
   },
   {
     "objectID": "course-redesign.html#course-learning-outcomes-unchanged",
     "href": "course-redesign.html#course-learning-outcomes-unchanged",
-    "title": "Computer Science I - CPS109 (Course Redesign)",
+    "title": "Computer Science I (Course Redesign)",
     "section": "Course Learning Outcomes (unchanged)",
     "text": "Course Learning Outcomes (unchanged)\nAt the end of the course, a successful student will be able to:\n\nUnderstand, interpret, articulate, and apply a basic knowledge of computer science in the identification, formulation, and solution of basic problems, including sorting, searching, and mathematical calculations.\nDesign algorithms to solve problems and implement them as Python programs\nDemonstrate ability in Python to use variables, perform user input, write conditions, loops, methods, functions, recursion, and utilize Python’s built-in data types.\nUnderstand the basic concept of time complexity and big O notation"
   },
   {
     "objectID": "course-redesign.html#topics-and-course-schedule",
     "href": "course-redesign.html#topics-and-course-schedule",
-    "title": "Computer Science I - CPS109 (Course Redesign)",
+    "title": "Computer Science I (Course Redesign)",
     "section": "Topics and Course Schedule",
     "text": "Topics and Course Schedule\nWeeks 1-8 follow the original Fall 2026 schedule. In weeks 9-12, classes and object-oriented programming moves from week 12 to week 9 (shifting the remaining three topics down by one week) so students learn object-oriented programming before starting the final project.\n\n\n\n\n\n\n\nWeek\nTopic\n\n\n\n\n1\nCourse intro, intro to computing & computer science, intro to Python\n\n\n2\nSimple numerical programs (arithmetic, math namespace)\n\n\n3\nFunctions & decision making (functions, if/else, conditions)\n\n\n4\nSequences & sequence operations (lists, tuples, strings)\n\n\n5\nSequence iteration (for loops, list comprehensions)\n\n\n\nStudy week: no classes, no labs, no office hours\n\n\n6\nGeneral iteration & examples (while loops)\n\n\n7\nMutability, other Python data types, examples (sets, dictionaries, 2D lists)\n\n\n8\nRecursion, self-similar subproblems\n\n\n9\nClasses, object-oriented programming\n\n\n10\nModules, files\n\n\n11\nExceptions and assertions, testing, debugging\n\n\n12\nSearching, sorting, basic time complexity (selection/insertion sort, Big-O)"
   },
   {
     "objectID": "course-redesign.html#assessment-weighting-breakdown",
     "href": "course-redesign.html#assessment-weighting-breakdown",
-    "title": "Computer Science I - CPS109 (Course Redesign)",
+    "title": "Computer Science I (Course Redesign)",
     "section": "Assessment Weighting Breakdown",
     "text": "Assessment Weighting Breakdown\n\n\n\nEvaluation Component\nDue Date\nPercentage of Final Grade\n\n\n\n\nMidterm Exam\nWeek 8\n30\n\n\nLab Submissions\nSunday following lab period\n8\n\n\nQuizzes\nDuring lab period (weeks 2-9)\n7\n\n\nAssignment\nWeek 12\n15\n\n\nFinal Exam\nTBD\n40\n\n\nTotal\n\n100%"
   },
   {
     "objectID": "course-redesign.html#redesigned-course-assignment",
     "href": "course-redesign.html#redesigned-course-assignment",
-    "title": "Computer Science I - CPS109 (Course Redesign)",
+    "title": "Computer Science I (Course Redesign)",
     "section": "Redesigned Course Assignment",
     "text": "Redesigned Course Assignment\nAs of Fall 2026, CPS109 has one assignment where students select any problem in their life and implement the programming topics in the course leading up to the midterm to solve it. We moved the assignment to the end of the term so students can have practice using all the course topics together. The assignment would be due after labs end, so the lab time slot has been repurposed for TA-supported project work.\n\nAssignment Guidelines\nProvide students with guidelines:\n\nAt least one class\nAt least one if/else statement\nAt least one for loop\nAt least one while loop\nAt least one function declaration\nAt least one recursive case (which may be simple)\n\n\n\nAssignment Options\nStudents choose a project from the list below or propose their own. Proposed projects must be approved by their TA to ensure they are feasible. The list gives beginners a starting point and frame of reference without limiting their creativity.\n\nCalculator\nMeasurement converter\nStudy planner\nBudget tracker\nQuiz game\nMeal planner\nWorkout tracker\n\n\n\nWritten Reflection\nAlongside their code, students submit a brief reflection (4-6 sentences) in two parts.\nPart 1. Respond to one or more of the following:\n\nWhat was the most challenging part of this assignment, and how did you work through it?\nChoose one part of your program that you are either proud of or unsure about. What makes you feel that way?\nWhat does your program do well, and where could it be better? How can you tell?\nIf you started this assignment over, what would you do differently, and why?\n\nPart 2. Respond to one or more of the following:\n\nBased on your experience, what do you think about using GenAI on an assignment like this one?\nWhat was your experience with GenAI in this assignment? This includes not using it.\nA student taking CPS109 next term asks whether they should use GenAI on this assignment. What would you tell them, based on your own experience?"
   },
   {
     "objectID": "course-redesign.html#genai-policy-change",
     "href": "course-redesign.html#genai-policy-change",
-    "title": "Computer Science I - CPS109 (Course Redesign)",
+    "title": "Computer Science I (Course Redesign)",
     "section": "GenAI Policy Change",
     "text": "GenAI Policy Change\nIn line with my GenAI Strategy, this redesign replaces the original syllabus’s prohibition on GenAI used in coursework with open use and disclosure."
   },
