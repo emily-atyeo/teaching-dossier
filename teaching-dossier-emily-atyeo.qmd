@@ -1,7 +1,6 @@
 ---
 title: "Teaching Dossier"
 author: "Emily Atyeo"
-date: today
 format:
   pdf:
     documentclass: scrreprt
@@ -13,7 +12,31 @@ format:
     include-in-header:
       text: |
         \usepackage{pdfpages}
+        % Spacing: no extra space above page titles or lists, or between contents entries.
+        % Subtitles get a little more than the paragraph gap above them (beforeskip is
+        % added to it). The negative afterskip
+        % cancels most of the paragraph gap below them, so the text under a heading
+        % sits closer than one paragraph does to the next (runin=false is needed
+        % for subtitles, where a negative afterskip otherwise means a run-in heading).
+        \RedeclareSectionCommand[beforeskip=0pt, afterskip=-4pt, tocbeforeskip=0pt]{chapter}
+        \RedeclareSectionCommands[runin=false, beforeskip=7pt, afterskip=-5pt]{section,subsection}
+        \usepackage{needspace}
+        \usepackage{enumitem}
+        \setlist{nosep}
+        \AddToHook{env/itemize/before}{\par\kern-\parskip}
+        \AddToHook{env/enumerate/before}{\par\kern-\parskip}
 ---
+
+```{=latex}
+% Contents page: number the main entries 1-6, like the site's table of contents.
+% The numbers appear only there, not on the headings. Appendices are unnumbered.
+\let\dossierchapterentry\addchaptertocentry
+\newcounter{dossierentry}
+\newcommand{\numberedchapterentry}[2]{%
+  \stepcounter{dossierentry}%
+  \dossierchapterentry{\arabic{dossierentry}.}{#2}}
+\let\addchaptertocentry\numberedchapterentry
+```
 
 # Teaching Philosophy
 
@@ -31,6 +54,26 @@ format:
 
 {{< include evidence.qmd >}}
 
+```{=latex}
+% Contents page: nest the next three chapters under "Sample Teaching Materials",
+% like the site's table of contents. They stay ordinary chapters in the body.
+% tocdepth is raised only around each entry, so the headings inside these
+% chapters stay out of the contents. The group ends before References.
+\newif\ifmaterialslabelled
+\newcounter{dossiersubentry}
+\renewcommand{\addchaptertocentry}[2]{%
+  \ifmaterialslabelled\else
+    \numberedchapterentry{}{Sample Teaching Materials}%
+    \global\materialslabelledtrue
+  \fi
+  \addtocontents{toc}{\protect\setcounter{tocdepth}{1}}%
+  \setcounter{tocdepth}{1}%
+  \stepcounter{dossiersubentry}%
+  \addtocentrydefault{section}{\arabic{dossierentry}\alph{dossiersubentry}.}{#2}%
+  \setcounter{tocdepth}{0}%
+  \addtocontents{toc}{\protect\setcounter{tocdepth}{0}}}
+```
+
 # Data Visualization (Course Design)
 
 {{< include course-design.qmd >}}
@@ -42,6 +85,11 @@ format:
 # Sample Lessons
 
 {{< include teaching.qmd >}}
+
+```{=latex}
+% End of the Sample Teaching Materials group
+\let\addchaptertocentry\numberedchapterentry
+```
 
 # References
 
@@ -55,6 +103,11 @@ format:
 
 ```{=latex}
 \par\endgroup
+```
+
+```{=latex}
+% Appendices are not numbered on the contents page
+\let\addchaptertocentry\dossierchapterentry
 ```
 
 # Appendix A: Data Visualization Course Design {#app-course-design}
@@ -73,7 +126,7 @@ format:
   \vspace*{\dimexpr 1in+\voffset+\topmargin+\headheight+\headsep\relax}%
   \hspace*{\dimexpr 1in+\hoffset+\oddsidemargin\relax}%
   \parbox[t]{\textwidth}{\raggedright #1}}}}
-\newcommand{\slidechapter}[1]{{\usekomafont{disposition}\usekomafont{chapter}#1\par}\vspace{1.2em}}
+\newcommand{\slidechapter}[1]{{\usekomafont{disposition}\usekomafont{chapter}#1\par}\vspace{0.2em}}
 \newcommand{\slidesection}[1]{{\usekomafont{disposition}\usekomafont{section}#1\par}}
 
 \includepdf[pages=1-4, nup=2x2, frame, delta=10pt 10pt, scale=0.85, offset=0 2.5cm,

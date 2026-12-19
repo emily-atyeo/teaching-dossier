@@ -41,7 +41,7 @@ website:
         href: references.qmd
       - icon: filetype-pdf
         text: "PDF"
-        href: full-dossier.qmd
+        href: teaching-dossier-emily-atyeo.qmd
         target: _blank
         aria-label: "Open full dossier (PDF, opens in new tab)"
   page-footer:

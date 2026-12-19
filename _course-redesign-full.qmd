@@ -1,4 +1,4 @@
-<!-- Shared by the dropdown on course-redesign.qmd and Appendix B of full-dossier.qmd: edit here, both update. -->
+<!-- Shared by the dropdown on course-redesign.qmd and Appendix B of teaching-dossier-emily-atyeo.qmd: edit here, both update. -->
 
 ## Course Description (unchanged)
 
@@ -32,6 +32,11 @@ Weeks 1-8 follow the original Fall 2026 schedule. In weeks 9-12, classes and obj
 | 10 | Modules, files |
 | 11 | Exceptions and assertions, testing, debugging |
 | 12 | Searching, sorting, basic time complexity (selection/insertion sort, Big-O) |
+
+```{=latex}
+% PDF only: keep this heading on the same page as its table
+\needspace{12\baselineskip}
+```
 
 ## Assessment Weighting Breakdown
 

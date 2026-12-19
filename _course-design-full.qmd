@@ -1,4 +1,4 @@
-<!-- Shared by the dropdown on course-design.qmd and Appendix A of full-dossier.qmd: edit here, both update. -->
+<!-- Shared by the dropdown on course-design.qmd and Appendix A of teaching-dossier-emily-atyeo.qmd: edit here, both update. -->
 
 ## Course Description
 
@@ -32,6 +32,11 @@ At the end of the course, a successful student will be able to:
 | 12 | Visualizing personal data (personal informatics, dashboards, reflection, affect) |
 
 Optional Textbook (weeks 1, 3, 4, 5): Munzner, T. (2014). *Visualization analysis and design*. CRC Press. Weeks 2 and 6 to 12 supplemented by research papers.
+
+```{=latex}
+% PDF only: keep this heading on the same page as its table
+\needspace{12\baselineskip}
+```
 
 ## Assessment Weighting Breakdown
 
