@@ -1,5 +1,5 @@
 ---
-title: "Computer Science I - CPS 109 (Course Redesign)"
+title: "Computer Science I - CPS109 (Course Redesign)"
 pagetitle: "Computer Science I (Course Redesign) | Emily Atyeo"
 ---
 

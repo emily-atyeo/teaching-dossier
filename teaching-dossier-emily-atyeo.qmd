@@ -24,12 +24,12 @@ format:
         \definecolor{metadata}{HTML}{555555}
         \makeatletter
         \AtBeginDocument{\color{bodytext}\let\default@color\current@color}
-        % Body: 10.5pt, line height 1.45, left-aligned, paragraphs separated by a gap
+        % Body: 10.5pt, line height 1.2, left-aligned, paragraphs separated by a gap
         % (don't mention \normalsize inside its own definition: pandoc expands macros
         % in this header and would loop forever)
-        \renewcommand{\normalsize}{\fontsize{10.5bp}{15.225bp}\selectfont}
+        \renewcommand{\normalsize}{\fontsize{10.5bp}{12.6bp}\selectfont}
         \normalsize
-        \AtBeginDocument{\raggedright\setlength{\parskip}{7bp plus 1bp}}
+        \AtBeginDocument{\raggedright\setlength{\parskip}{11bp plus 1bp}}
         % No single lines of a paragraph stranded at the top or bottom of a page
         \clubpenalty=10000 \@clubpenalty=10000 \widowpenalty=10000
         % Headings: # 17pt bold with a light gray rule under it, ## 12.5pt bold,
@@ -40,13 +40,18 @@ format:
         \setkomafont{section}{\fontsize{12.5bp}{16bp}\selectfont\bfseries\color{subtitle}}
         \setkomafont{subsection}{\headingsemibold\fontsize{10.5bp}{14bp}\selectfont\color{subtitle}}
         \setkomafont{chapterentry}{\normalfont\bfseries} % contents page: body font throughout
-        % The paragraph gap is added to these skips. The negative afterskip cancels most
-        % of it, so a heading sits closer to its own text than paragraphs do to each other.
-        \RedeclareSectionCommand[beforeskip=0pt, afterskip=5bp, tocbeforeskip=0pt]{chapter}
-        \RedeclareSectionCommand[runin=false, beforeskip=7bp, afterskip=-5bp]{section}
-        \RedeclareSectionCommand[runin=false, beforeskip=6.5bp, afterskip=-5bp]{subsection}
-        % ### straight after ##: 6pt between them (4 here, plus the 2 left by the skips)
-        \AddToHook{cmd/subsection/before}{\par\if@nobreak\vskip4bp\fi}
+        % The 11pt paragraph gap is added to these skips, above and below, and the taller
+        % heading lines add about 2pt more above. Visible gaps: 15-16pt above ##, about
+        % 13pt above ###, and 11 - 7.5 = 3.5pt below both.
+        \RedeclareSectionCommand[beforeskip=0pt, afterskip=1bp, tocbeforeskip=0pt]{chapter}
+        \RedeclareSectionCommand[runin=false, beforeskip=2bp, afterskip=-7.5bp]{section}
+        \RedeclareSectionCommand[runin=false, beforeskip=0pt, afterskip=-7.5bp]{subsection}
+        % ### straight after ##: 6pt between them (2.5 here, plus the 3.5 below ##)
+        \AddToHook{cmd/subsection/before}{\par\if@nobreak\vskip2.5bp\fi}
+        % Table straight after a heading: 5pt extra, or the rule sits too close to it
+        \AddToHook{env/longtable/before}{\if@nobreak\setlength{\LTpre}{15.5bp}\fi}
+        % Nothing extra below tables: the paragraph or heading gap is enough
+        \AtBeginDocument{\setlength{\LTpost}{-2bp}}
         % \titledepth: same gap to the rule whether or not a title has descenders
         \newcommand{\titledepth}{\rule[-5bp]{0pt}{5bp}}
         \newcommand{\chapterrule}{\par\nobreak\vskip2bp
@@ -68,9 +73,12 @@ format:
         \AtBeginDocument{\hypersetup{allcolors=linkslate}}
         \usepackage{needspace}
         \usepackage{enumitem}
-        \setlist{nosep}
-        \AddToHook{env/itemize/before}{\par\kern-\parskip}
-        \AddToHook{env/enumerate/before}{\par\kern-\parskip}
+        % Lists: 4pt between items, and between the lead-in line and the first item
+        % (pandoc puts \tightlist in each list, which would reset the item gap to zero)
+        \setlist{nosep, itemsep=4bp}
+        \AtBeginDocument{\renewcommand{\tightlist}{\setlength{\itemsep}{4bp}\setlength{\parskip}{0pt}}}
+        \AddToHook{env/itemize/before}{\par\kern\dimexpr4bp-\parskip\relax}
+        \AddToHook{env/enumerate/before}{\par\kern\dimexpr4bp-\parskip\relax}
         % Grays for the peer evaluation bars, table header rows, and slide borders
         \definecolor{quotebar}{gray}{0.70}
         \definecolor{tableheader}{gray}{0.94}
@@ -89,7 +97,7 @@ format:
         \RenewDocumentEnvironment{longtable}{O{c}m}{
           \tl_set:Nn \l_dossier_cols_tl {#2}
           \regex_replace_all:nnN { \@ \cB. \cE. } { } \l_dossier_cols_tl
-          \renewcommand{\arraystretch}{1.1}
+          \renewcommand{\arraystretch}{1.25}
           \addtolength{\linewidth}{-2\tabcolsep}
           \use:e { \exp_not:N \plainlongtable [c] { \exp_not:V \l_dossier_cols_tl } }
         }{\endplainlongtable}
@@ -98,19 +106,19 @@ format:
         \definecolor{quotetext}{HTML}{333333}
         \usepackage[most]{tcolorbox}
         \newtcolorbox{peerquote}{blanker, breakable, left=12pt, top=2pt, bottom=2pt,
-          borderline west={2pt}{0pt}{quotebar}, before skip=10pt, after skip=10pt,
+          borderline west={2pt}{0pt}{quotebar}, before skip=11bp, after skip=11bp,
           fontupper=\raggedright, coltext=quotetext}
         % Sample lessons: pdf-only.lua wraps each in a lessonblock, which never splits
         % across pages, and puts a \lessonrule between them
         \newtcolorbox{lessonblock}{blanker, before skip=0pt, after skip=0pt,
-          coltext=bodytext, before upper={\raggedright\setlength{\parskip}{7bp}}}
-        % (18pt of visible space on each side; the box above ends a little low, hence 25)
-        \newcommand{\lessonrule}{\par\nobreak\vskip25bp
+          coltext=bodytext, before upper={\raggedright\setlength{\parskip}{11bp}}}
+        % (18pt of visible space on each side; the box above ends a little low, hence 29)
+        \newcommand{\lessonrule}{\par\nobreak\vskip29bp
           {\color{headingrule}\hrule height 0.75bp}\nobreak\vskip18bp}
         \newcommand{\lessontitle}[1]{%
           {\sffamily\bfseries\fontsize{11.5bp}{14.5bp}\selectfont #1\par}}
         \newenvironment{lessonmeta}%
-          {\par\vspace{-5bp}\fontsize{9.5bp}{13.5bp}\selectfont\color{metadata}}{\par}
+          {\par\vspace{-9bp}\fontsize{9.5bp}{11.4bp}\selectfont\color{metadata}}{\par}
 ---
 
 ```{=latex}
@@ -216,7 +224,7 @@ format:
 ```{=latex}
 % The "Taught in..." lines are blockquotes in teaching.qmd (lessonmeta: see the header)
 \begingroup
-\nobreak\vskip11bp % 6pt between the 5c heading and the first lesson title
+\nobreak\vskip7.5bp % 6pt between the 5c heading and the first lesson title
 \renewenvironment{quote}{\begin{lessonmeta}}{\end{lessonmeta}}
 ```
 
@@ -233,7 +241,7 @@ format:
 
 ```{=latex}
 % Reference list: left-aligned with a hanging indent, 1pt smaller than the body
-\begingroup\fontsize{9.5bp}{13bp}\selectfont\raggedright\setlength{\leftskip}{1.5em}\setlength{\parindent}{-1.5em}
+\begingroup\fontsize{9.5bp}{11.4bp}\selectfont\setlength{\parskip}{6bp}\raggedright\setlength{\leftskip}{1.5em}\setlength{\parindent}{-1.5em}
 \makeatletter\@afterindenttrue\makeatother % so the entry right after the heading hangs too
 ```
 

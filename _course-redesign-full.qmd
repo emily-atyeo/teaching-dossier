@@ -51,7 +51,7 @@ Weeks 1-8 follow the original Fall 2026 schedule. In weeks 9-12, classes and obj
 
 ## Redesigned Course Assignment
 
-As of Fall 2026, CPS 109 has one assignment where students select any problem in their life and implement the programming topics in the course leading up to the midterm to solve it. We moved the assignment to the end of the term so students can have practice using all the course topics together. The assignment would be due after labs end, so the lab time slot has been repurposed for TA-supported project work.
+As of Fall 2026, CPS109 has one assignment where students select any problem in their life and implement the programming topics in the course leading up to the midterm to solve it. We moved the assignment to the end of the term so students can have practice using all the course topics together. The assignment would be due after labs end, so the lab time slot has been repurposed for TA-supported project work.
 
 ### Assignment Guidelines
 
@@ -91,7 +91,7 @@ Alongside their code, students submit a brief reflection (4-6 sentences) in two 
 
 - Based on your experience, what do you think about using GenAI on an assignment like this one?
 - What was your experience with GenAI in this assignment? This includes not using it.
-- A student taking CPS 109 next term asks whether they should use GenAI on this assignment. What would you tell them, based on your own experience?
+- A student taking CPS109 next term asks whether they should use GenAI on this assignment. What would you tell them, based on your own experience?
 
 ## GenAI Policy Change
 
