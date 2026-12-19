@@ -8,26 +8,109 @@ format:
     toc-depth: 1
     number-sections: false
     colorlinks: true
-    mainfont: "Helvetica Neue"
+    mainfont: "Georgia"
+    sansfont: "Source Sans Pro"
+    filters:
+      - pdf-only.lua
     include-in-header:
       text: |
         \usepackage{pdfpages}
-        % Spacing: no extra space above page titles or lists, or between contents entries.
-        % Subtitles get a little more than the paragraph gap above them (beforeskip is
-        % added to it). The negative afterskip
-        % cancels most of the paragraph gap below them, so the text under a heading
-        % sits closer than one paragraph does to the next (runin=false is needed
-        % for subtitles, where a negative afterskip otherwise means a run-in heading).
-        \RedeclareSectionCommand[beforeskip=0pt, afterskip=-4pt, tocbeforeskip=0pt]{chapter}
-        \RedeclareSectionCommand[runin=false, beforeskip=7pt, afterskip=-5pt]{section}
-        \RedeclareSectionCommand[runin=false, beforeskip=4pt, afterskip=-5pt]{subsection}
-        % Heading levels: ## is bold; ### is the same size but italic, not bold
-        \setkomafont{subsection}{\Large\mdseries\itshape}
+        % Typography: Georgia body, Source Sans Pro headings.
+        % Sizes are in bp, the unit Word and PDF viewers call "pt".
+        \usepackage{xcolor}
+        \definecolor{bodytext}{HTML}{222222}
+        \definecolor{subtitle}{HTML}{333344}
+        \definecolor{headingrule}{HTML}{DDDDDD}
+        \definecolor{metadata}{HTML}{555555}
+        \makeatletter
+        \AtBeginDocument{\color{bodytext}\let\default@color\current@color}
+        % Body: 10.5pt, line height 1.45, left-aligned, paragraphs separated by a gap
+        % (don't mention \normalsize inside its own definition: pandoc expands macros
+        % in this header and would loop forever)
+        \renewcommand{\normalsize}{\fontsize{10.5bp}{15.225bp}\selectfont}
+        \normalsize
+        \AtBeginDocument{\raggedright\setlength{\parskip}{7bp plus 1bp}}
+        % No single lines of a paragraph stranded at the top or bottom of a page
+        \clubpenalty=10000 \@clubpenalty=10000 \widowpenalty=10000
+        % Headings: # 17pt bold with a light gray rule under it, ## 12.5pt bold,
+        % ### 10.5pt semibold
+        \newfontfamily\headingsemibold{Source Sans Pro SemiBold}[Scale=1]
+        \setkomafont{disposition}{\normalfont\sffamily\color{bodytext}}
+        \setkomafont{chapter}{\fontsize{17bp}{21bp}\selectfont\bfseries}
+        \setkomafont{section}{\fontsize{12.5bp}{16bp}\selectfont\bfseries\color{subtitle}}
+        \setkomafont{subsection}{\headingsemibold\fontsize{10.5bp}{14bp}\selectfont\color{subtitle}}
+        \setkomafont{chapterentry}{\normalfont\bfseries} % contents page: body font throughout
+        % The paragraph gap is added to these skips. The negative afterskip cancels most
+        % of it, so a heading sits closer to its own text than paragraphs do to each other.
+        \RedeclareSectionCommand[beforeskip=0pt, afterskip=5bp, tocbeforeskip=0pt]{chapter}
+        \RedeclareSectionCommand[runin=false, beforeskip=7bp, afterskip=-5bp]{section}
+        \RedeclareSectionCommand[runin=false, beforeskip=6.5bp, afterskip=-5bp]{subsection}
+        % ### straight after ##: 6pt between them (4 here, plus the 2 left by the skips)
+        \AddToHook{cmd/subsection/before}{\par\if@nobreak\vskip4bp\fi}
+        % \titledepth: same gap to the rule whether or not a title has descenders
+        \newcommand{\titledepth}{\rule[-5bp]{0pt}{5bp}}
+        \newcommand{\chapterrule}{\par\nobreak\vskip2bp
+          {\color{headingrule}\hrule height 0.5bp}}
+        \renewcommand{\chapterlinesformat}[3]{\@hangfrom{\titledepth#2}{#3}\chapterrule}
+        % Cover: title and name only, centered, a little over a third of the way down
+        \renewcommand{\maketitle}{%
+          \thispagestyle{empty}%
+          \vspace*{2.65in}%
+          \begingroup\centering\setlength{\parskip}{0pt}%
+          {\usekomafont{disposition}\bfseries\fontsize{24bp}{29bp}\selectfont\@title\par}%
+          \vskip 8pt
+          {\fontsize{14bp}{18bp}\selectfont\@author\par}%
+          \endgroup
+          \clearpage}
+        \makeatother
+        % Links: dark slate instead of bright blue
+        \definecolor{linkslate}{HTML}{44587A}
+        \AtBeginDocument{\hypersetup{allcolors=linkslate}}
         \usepackage{needspace}
         \usepackage{enumitem}
         \setlist{nosep}
         \AddToHook{env/itemize/before}{\par\kern-\parskip}
         \AddToHook{env/enumerate/before}{\par\kern-\parskip}
+        % Grays for the peer evaluation bars, table header rows, and slide borders
+        \definecolor{quotebar}{gray}{0.70}
+        \definecolor{tableheader}{gray}{0.94}
+        \definecolor{slideframe}{gray}{0.75}
+        % Tables: horizontal rules only, light gray header row (bold text: pdf-only.lua).
+        % The outer @{} are dropped so the text sits inside the tint, and the width
+        % is reduced to match. Rule gaps are zero so the tint meets the rules.
+        \usepackage{colortbl}
+        \setlength{\aboverulesep}{0pt}
+        \setlength{\belowrulesep}{0pt}
+        \let\plaintoprule\toprule
+        \renewcommand{\toprule}{\plaintoprule\rowcolor{tableheader}}
+        \ExplSyntaxOn
+        \tl_new:N \l_dossier_cols_tl
+        \NewEnvironmentCopy{plainlongtable}{longtable}
+        \RenewDocumentEnvironment{longtable}{O{c}m}{
+          \tl_set:Nn \l_dossier_cols_tl {#2}
+          \regex_replace_all:nnN { \@ \cB. \cE. } { } \l_dossier_cols_tl
+          \renewcommand{\arraystretch}{1.1}
+          \addtolength{\linewidth}{-2\tabcolsep}
+          \use:e { \exp_not:N \plainlongtable [c] { \exp_not:V \l_dossier_cols_tl } }
+        }{\endplainlongtable}
+        \ExplSyntaxOff
+        % Peer evaluations: upright, with a thin bar on the left
+        \definecolor{quotetext}{HTML}{333333}
+        \usepackage[most]{tcolorbox}
+        \newtcolorbox{peerquote}{blanker, breakable, left=12pt, top=2pt, bottom=2pt,
+          borderline west={2pt}{0pt}{quotebar}, before skip=10pt, after skip=10pt,
+          fontupper=\raggedright, coltext=quotetext}
+        % Sample lessons: pdf-only.lua wraps each in a lessonblock, which never splits
+        % across pages, and puts a \lessonrule between them
+        \newtcolorbox{lessonblock}{blanker, before skip=0pt, after skip=0pt,
+          coltext=bodytext, before upper={\raggedright\setlength{\parskip}{7bp}}}
+        % (18pt of visible space on each side; the box above ends a little low, hence 25)
+        \newcommand{\lessonrule}{\par\nobreak\vskip25bp
+          {\color{headingrule}\hrule height 0.75bp}\nobreak\vskip18bp}
+        \newcommand{\lessontitle}[1]{%
+          {\sffamily\bfseries\fontsize{11.5bp}{14.5bp}\selectfont #1\par}}
+        \newenvironment{lessonmeta}%
+          {\par\vspace{-5bp}\fontsize{9.5bp}{13.5bp}\selectfont\color{metadata}}{\par}
 ---
 
 ```{=latex}
@@ -37,14 +120,18 @@ format:
 ```
 
 ```{=latex}
-% Contents page: number the main entries 1-6, like the site's table of contents.
-% The numbers appear only there, not on the headings. Appendices are unnumbered.
+% Number the main entries 1-6, like the site's table of contents, both on the
+% contents page and on the headings themselves. Appendices are unnumbered.
 \let\dossierchapterentry\addchaptertocentry
 \newcounter{dossierentry}
 \newcommand{\numberedchapterentry}[2]{%
   \stepcounter{dossierentry}%
   \dossierchapterentry{\arabic{dossierentry}.}{#2}}
 \let\addchaptertocentry\numberedchapterentry
+\makeatletter
+\let\dossierchapterlines\chapterlinesformat
+\renewcommand{\chapterlinesformat}[3]{\@hangfrom{\titledepth\arabic{dossierentry}.\enskip}{#3}\chapterrule}
+\makeatother
 ```
 
 # Teaching Philosophy
@@ -53,7 +140,17 @@ format:
 
 # Research-Informed Teaching
 
+```{=latex}
+% Figure 1 (pdf-only.lua centers it and keeps it with its section)
+\begingroup
+\renewcommand{\pandocbounded}[1]{\resizebox{0.69\linewidth}{!}{#1}\\}
+```
+
 {{< include research-teaching.qmd >}}
+
+```{=latex}
+\par\endgroup
+```
 
 # Generative AI Strategy
 
@@ -61,50 +158,82 @@ format:
 
 # Evidence of Effective Teaching
 
+```{=latex}
+\begingroup
+\renewenvironment{quote}{\begin{peerquote}}{\end{peerquote}}
+```
+
 {{< include evidence.qmd >}}
 
 ```{=latex}
-% Contents page: nest the next three chapters under "Sample Teaching Materials",
-% like the site's table of contents. They stay ordinary chapters in the body.
-% tocdepth is raised only around each entry, so the headings inside these
-% chapters stay out of the contents. The group ends before References.
-\newif\ifmaterialslabelled
+\par\endgroup
+```
+
+# Sample Teaching Materials
+
+```{=latex}
+% Contents page: list the next three headings as 5a-5c, like the site's table of
+% contents. They are sections of this chapter, so they run on without page breaks.
+% tocdepth is raised only around each entry, so the headings inside them
+% stay out of the contents. The group ends before References.
 \newcounter{dossiersubentry}
-\renewcommand{\addchaptertocentry}[2]{%
-  \ifmaterialslabelled\else
-    \numberedchapterentry{}{Sample Teaching Materials}%
-    \global\materialslabelledtrue
-  \fi
+\let\dossiersectionentry\addsectiontocentry
+\renewcommand{\addsectiontocentry}[2]{%
   \addtocontents{toc}{\protect\setcounter{tocdepth}{1}}%
   \setcounter{tocdepth}{1}%
   \stepcounter{dossiersubentry}%
   \addtocentrydefault{section}{\arabic{dossierentry}\alph{dossiersubentry}.}{#2}%
   \setcounter{tocdepth}{0}%
   \addtocontents{toc}{\protect\setcounter{tocdepth}{0}}}
+% Same numbers on the headings. A section heading is printed before its contents
+% entry steps the counter, hence the +1.
+\newcounter{dossiernextsub}
+\makeatletter
+\let\dossiersectionlines\sectionlinesformat
+\renewcommand{\sectionlinesformat}[4]{%
+  \Ifstr{#1}{section}{%
+    \setcounter{dossiernextsub}{\numexpr\value{dossiersubentry}+1\relax}%
+    \@hangfrom{\arabic{dossierentry}\alph{dossiernextsub}.\enskip}{#4}%
+  }{\dossiersectionlines{#1}{#2}{#3}{#4}}}
+\makeatother
 ```
 
-# Data Visualization (Course Design)
+## Data Visualization (Course Design)
 
 {{< include course-design.qmd >}}
 
-# Computer Science I (Course Redesign)
+## Computer Science I (Course Redesign)
 
 {{< include course-redesign.qmd >}}
 
-# Sample Lessons
+```{=latex}
+% Keep both lessons on one page, so the rule between them has a lesson on each side
+\needspace{430bp}
+```
+
+## Sample Lessons
+
+```{=latex}
+% The "Taught in..." lines are blockquotes in teaching.qmd (lessonmeta: see the header)
+\begingroup
+\nobreak\vskip11bp % 6pt between the 5c heading and the first lesson title
+\renewenvironment{quote}{\begin{lessonmeta}}{\end{lessonmeta}}
+```
 
 {{< include teaching.qmd >}}
 
 ```{=latex}
+\par\endgroup
 % End of the Sample Teaching Materials group
-\let\addchaptertocentry\numberedchapterentry
+\let\addsectiontocentry\dossiersectionentry
+\let\sectionlinesformat\dossiersectionlines
 ```
 
 # References
 
 ```{=latex}
-% Reference list: left-aligned with a hanging indent
-\begingroup\raggedright\setlength{\leftskip}{1.5em}\setlength{\parindent}{-1.5em}
+% Reference list: left-aligned with a hanging indent, 1pt smaller than the body
+\begingroup\fontsize{9.5bp}{13bp}\selectfont\raggedright\setlength{\leftskip}{1.5em}\setlength{\parindent}{-1.5em}
 \makeatletter\@afterindenttrue\makeatother % so the entry right after the heading hangs too
 ```
 
@@ -117,13 +246,14 @@ format:
 ```{=latex}
 % Appendices are not numbered on the contents page
 \let\addchaptertocentry\dossierchapterentry
+\let\chapterlinesformat\dossierchapterlines
 ```
 
 # Appendix A: Data Visualization Course Design {#app-course-design}
 
 {{< include _course-design-full.qmd >}}
 
-# Appendix B: CPS 109 Course Redesign {#app-course-redesign}
+# Appendix B: Computer Science I Course Redesign {#app-course-redesign}
 
 {{< include _course-redesign-full.qmd >}}
 
@@ -135,16 +265,20 @@ format:
   \vspace*{\dimexpr 1in+\voffset+\topmargin+\headheight+\headsep\relax}%
   \hspace*{\dimexpr 1in+\hoffset+\oddsidemargin\relax}%
   \parbox[t]{\textwidth}{\raggedright #1}}}}
-\newcommand{\slidechapter}[1]{{\usekomafont{disposition}\usekomafont{chapter}#1\par}\vspace{0.2em}}
+\newcommand{\slidechapter}[1]{{\usekomafont{disposition}\usekomafont{chapter}\titledepth#1\chapterrule}\vspace{12bp}}
 \newcommand{\slidesection}[1]{{\usekomafont{disposition}\usekomafont{section}#1\par}}
 
-\includepdf[pages=1-4, nup=2x2, frame, delta=10pt 10pt, scale=0.85, offset=0 2.5cm,
+% Hairline border around each slide
+\setlength{\fboxrule}{0.5pt}
+\renewcommand{\fbox}[1]{\fcolorbox{slideframe}{white}{#1}}
+
+\includepdf[pages=1-4, nup=2x2, frame, delta=10pt 10pt, scale=0.85, offset=0 3.5cm,
   addtotoc={1,chapter,0,{Appendix C: Sample Lesson Slides},app:slides,
             1,section,1,{Should You Truncate the Y-Axis?},app:yaxis},
   pagecommand={}, picturecommand*={\slideheading{\slidechapter{Appendix C: Sample Lesson Slides}\slidesection{Should You Truncate the Y-Axis?}}}]{slides/Should-You-Truncate-the-YAxis.pdf}
 \includepdf[pages=5-, nup=2x2, frame, delta=10pt 10pt, scale=0.85, pagecommand={}]{slides/Should-You-Truncate-the-YAxis.pdf}
 
-\includepdf[pages=1-4, nup=2x2, frame, delta=10pt 10pt, scale=0.85, offset=0 3.5cm,
+\includepdf[pages=1-4, nup=2x2, frame, delta=10pt 10pt, scale=0.85, offset=0 4.7cm,
   addtotoc={1,section,1,{LLM Tool Calling},app:llm},
   pagecommand={}, picturecommand*={\slideheading{\slidesection{LLM Tool Calling}}}]{slides/LLM-Tool-Calling.pdf}
 \includepdf[pages=5-, nup=2x2, frame, delta=10pt 10pt, scale=0.85, pagecommand={}]{slides/LLM-Tool-Calling.pdf}
