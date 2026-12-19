@@ -1,49 +1,17 @@
 -- Used only by teaching-dossier-emily-atyeo.qmd (the PDF). The website never loads this file.
--- 1. Wording fixes for text that the PDF shares with the website's pages.
--- 2. Bold column headers in tables.
--- 3. Run-in labels ("Learning Goals." etc.) in italics instead of bold.
--- 4. Figure 1 is centered and kept on the same page as the section it ends
+-- 1. Bold column headers in tables.
+-- 2. Run-in labels ("Learning Goals." etc.) in italics instead of bold.
+-- 3. Figure 1 is centered and kept on the same page as the section it ends
 --    ("Affect and Self-Compassion").
--- 5. Each lesson under "Sample Lessons" is kept on one page (lessonblock in the .qmd
+-- 4. Each lesson under "Sample Lessons" is kept on one page (lessonblock in the .qmd
 --    header), with a thin rule between lessons.
 
-local found = { pippin = false, compassionate = false, comma = false,
-  learning_goals = false, part_1 = false, part_2 = false,
+local found = { learning_goals = false, part_1 = false, part_2 = false,
   figure_1 = false, lesson_blocks = false }
 
 local run_in_labels = {
   ["Learning Goals."] = "learning_goals", ["Part 1."] = "part_1", ["Part 2."] = "part_2",
 }
-
-local function is_str(x, text) return x and x.t == "Str" and x.text == text end
-local function is_gap(x) return x and (x.t == "Space" or x.t == "SoftBreak") end
-
-local function fix_wording(inlines)
-  local out = pandoc.Inlines({})
-  local i = 1
-  while i <= #inlines do
-    local a, b, c = inlines[i], inlines[i + 1], inlines[i + 2]
-    if is_str(a, "Pippin.") then
-      out:insert(pandoc.Emph({ pandoc.Str("Pippin") }))
-      out:insert(pandoc.Str("."))
-      found.pippin = true
-      i = i + 1
-    elseif is_str(a, "self") and is_gap(b) and is_str(c, "compassionate") then
-      out:insert(pandoc.Str("self-compassionate"))
-      found.compassionate = true
-      i = i + 3
-    elseif is_str(a, "reader") and is_gap(b) and is_str(c, "and")
-        and is_str(inlines[i + 4], "purpose.") then
-      out:insert(pandoc.Str("reader,"))
-      found.comma = true
-      i = i + 1
-    else
-      out:insert(a)
-      i = i + 1
-    end
-  end
-  return out
-end
 
 local function italic_labels(para)
   local first = para.content[1]
@@ -122,4 +90,4 @@ local function report(doc)
   return doc
 end
 
-return { { Inlines = fix_wording, Para = italic_labels, Table = bold_headers }, { Pandoc = place_figure }, { Pandoc = lesson_blocks }, { Pandoc = report } }
+return { { Para = italic_labels, Table = bold_headers }, { Pandoc = place_figure }, { Pandoc = lesson_blocks }, { Pandoc = report } }

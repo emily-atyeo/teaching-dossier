@@ -9,7 +9,7 @@ Students in this undergraduate course learn to design, build, and critique visua
 At the end of the course, a successful student will be able to:
 
 - Document a dataset’s origin and collection process.
-- Design and build static and interactive visualizations, choosing encodings, colour, and interaction to suit the data, reader and purpose.
+- Design and build static and interactive visualizations, choosing encodings, colour, and interaction to suit the data, reader, and purpose.
 - Analyze how a visualization can mislead or emotionally move its readers.
 - Critique and evaluate visualizations, their own and others’.
 
