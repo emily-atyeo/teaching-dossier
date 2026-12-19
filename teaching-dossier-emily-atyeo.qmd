@@ -19,13 +19,22 @@ format:
         % sits closer than one paragraph does to the next (runin=false is needed
         % for subtitles, where a negative afterskip otherwise means a run-in heading).
         \RedeclareSectionCommand[beforeskip=0pt, afterskip=-4pt, tocbeforeskip=0pt]{chapter}
-        \RedeclareSectionCommands[runin=false, beforeskip=7pt, afterskip=-5pt]{section,subsection}
+        \RedeclareSectionCommand[runin=false, beforeskip=7pt, afterskip=-5pt]{section}
+        \RedeclareSectionCommand[runin=false, beforeskip=4pt, afterskip=-5pt]{subsection}
+        % Heading levels: ## is bold; ### is the same size but italic, not bold
+        \setkomafont{subsection}{\Large\mdseries\itshape}
         \usepackage{needspace}
         \usepackage{enumitem}
         \setlist{nosep}
         \AddToHook{env/itemize/before}{\par\kern-\parskip}
         \AddToHook{env/enumerate/before}{\par\kern-\parskip}
 ---
+
+```{=latex}
+% Link to the website, printed under the list on the contents page
+\vspace{1em}
+\noindent Online version: \url{https://emily-atyeo.github.io/teaching-dossier/}
+```
 
 ```{=latex}
 % Contents page: number the main entries 1-6, like the site's table of contents.
