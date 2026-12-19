@@ -1,8 +1,8 @@
 -- Used only by teaching-dossier-emily-atyeo.qmd (the PDF). The website never loads this file.
 -- 1. Bold column headers in tables.
 -- 2. Run-in labels ("Learning Goals." etc.) in italics instead of bold.
--- 3. Figure 1 is centered and kept on the same page as the section it ends
---    ("Affect and Self-Compassion").
+-- 3. Figure 1 is centered, and its page runs slightly deeper so that all of
+--    "Research-Informed Teaching" fits on one page.
 -- 4. Each lesson under "Sample Lessons" is kept on one page (lessonblock in the .qmd
 --    header), with a thin rule between lessons.
 
@@ -43,9 +43,9 @@ local function place_figure(doc)
     if heading and b.t == "Para" and b.content[1].t == "Image"
         and pandoc.utils.stringify(b):find("Figure 1.", 1, true) then
       doc.blocks:insert(i + 1, pandoc.RawBlock("latex", "\\end{center}"))
-      doc.blocks:insert(i, pandoc.RawBlock("latex", "\\begin{center}"))
-      -- room for the heading, its paragraph, and the figure
-      doc.blocks:insert(heading, pandoc.RawBlock("latex", "\\needspace{330bp}"))
+      doc.blocks:insert(i, pandoc.RawBlock("latex", "\\vspace{-10bp}\\begin{center}"))
+      -- one extra line or so at the bottom of this page, so the caption fits
+      doc.blocks:insert(heading, pandoc.RawBlock("latex", "\\par\\enlargethispage{16bp}"))
       found.figure_1 = true
       return doc
     end

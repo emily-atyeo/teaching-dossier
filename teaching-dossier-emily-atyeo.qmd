@@ -149,9 +149,9 @@ format:
 # Research-Informed Teaching
 
 ```{=latex}
-% Figure 1 (pdf-only.lua centers it and keeps it with its section)
+% Figure 1 (pdf-only.lua centers it). Sized so this whole section fits on one page
 \begingroup
-\renewcommand{\pandocbounded}[1]{\resizebox{0.69\linewidth}{!}{#1}\\}
+\renewcommand{\pandocbounded}[1]{\resizebox{0.55\linewidth}{!}{#1}\\}
 ```
 
 {{< include research-teaching.qmd >}}
